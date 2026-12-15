@@ -1,0 +1,2 @@
+states,rrils_reps_per_state,total_rrils_runs,mean_best_gap_pct,median_best_gap_pct,max_best_gap_pct,states_with_best_exact_hit,mean_run_gap_pct,median_run_gap_pct,p90_run_gap_pct,max_run_gap_pct,exact_run_hits,exact_run_hit_rate,canonical_mean_gap_pct,canonical_median_gap_pct,canonical_max_gap_pct,canonical_exact_hits,mean_exact_solver_runtime_s,mean_rrils_runtime_s
+15,30,450,0.0,0.0,0.0,15,7.118261881266497e-05,0.0,0.0,0.002863612574878443,433,0.9622222222222222,0.00012153569121175329,0.0,0.0018230353681762993,14,0.03087834153332854,0.04498984139999973
