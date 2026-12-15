@@ -1,0 +1,3151 @@
+profile,run,rep,method,gap_pct
+Moderate,0,0,ILS-adapted,0.0
+Moderate,0,1,ILS-adapted,0.0
+Moderate,0,2,ILS-adapted,0.0
+Moderate,0,3,ILS-adapted,0.0
+Moderate,0,4,ILS-adapted,0.0
+Moderate,0,5,ILS-adapted,0.0
+Moderate,0,6,ILS-adapted,0.0
+Moderate,0,7,ILS-adapted,0.0
+Moderate,0,8,ILS-adapted,0.0
+Moderate,0,9,ILS-adapted,0.0
+Moderate,0,10,ILS-adapted,0.0
+Moderate,0,11,ILS-adapted,0.0
+Moderate,0,12,ILS-adapted,0.0
+Moderate,0,13,ILS-adapted,0.0
+Moderate,0,14,ILS-adapted,0.0
+Moderate,0,15,ILS-adapted,0.0
+Moderate,0,16,ILS-adapted,0.0
+Moderate,0,17,ILS-adapted,0.0
+Moderate,0,18,ILS-adapted,0.0
+Moderate,0,19,ILS-adapted,0.0
+Moderate,0,20,ILS-adapted,0.0
+Moderate,0,21,ILS-adapted,0.0
+Moderate,0,22,ILS-adapted,0.0
+Moderate,0,23,ILS-adapted,0.0
+Moderate,0,24,ILS-adapted,0.0
+Moderate,0,25,ILS-adapted,0.0
+Moderate,0,26,ILS-adapted,0.0
+Moderate,0,27,ILS-adapted,0.0
+Moderate,0,28,ILS-adapted,0.0
+Moderate,0,29,ILS-adapted,0.0
+Moderate,0,0,FPSO-inspired,0.0
+Moderate,0,1,FPSO-inspired,0.4045257446110727
+Moderate,0,2,FPSO-inspired,0.0
+Moderate,0,3,FPSO-inspired,0.0
+Moderate,0,4,FPSO-inspired,0.0
+Moderate,0,5,FPSO-inspired,0.0
+Moderate,0,6,FPSO-inspired,0.49837183802038615
+Moderate,0,7,FPSO-inspired,0.12679882649712756
+Moderate,0,8,FPSO-inspired,0.0
+Moderate,0,9,FPSO-inspired,0.0
+Moderate,0,10,FPSO-inspired,0.12679882649712756
+Moderate,0,11,FPSO-inspired,0.0
+Moderate,0,12,FPSO-inspired,0.0
+Moderate,0,13,FPSO-inspired,0.0
+Moderate,0,14,FPSO-inspired,0.0
+Moderate,0,15,FPSO-inspired,0.12679882649712756
+Moderate,0,16,FPSO-inspired,0.12679882649712756
+Moderate,0,17,FPSO-inspired,0.0
+Moderate,0,18,FPSO-inspired,0.0
+Moderate,0,19,FPSO-inspired,0.0
+Moderate,0,20,FPSO-inspired,0.0
+Moderate,0,21,FPSO-inspired,0.12115823288060062
+Moderate,0,22,FPSO-inspired,0.0
+Moderate,0,23,FPSO-inspired,0.0
+Moderate,0,24,FPSO-inspired,0.49837183802038615
+Moderate,0,25,FPSO-inspired,0.0
+Moderate,0,26,FPSO-inspired,0.12115823288060062
+Moderate,0,27,FPSO-inspired,0.49837183802038615
+Moderate,0,28,FPSO-inspired,0.4045257446110727
+Moderate,0,29,FPSO-inspired,0.12679882649712756
+Moderate,0,0,PSO,0.0
+Moderate,0,1,PSO,0.0
+Moderate,0,2,PSO,0.0
+Moderate,0,3,PSO,0.0
+Moderate,0,4,PSO,0.12679882649712756
+Moderate,0,5,PSO,0.12679882649712756
+Moderate,0,6,PSO,0.0
+Moderate,0,7,PSO,0.0
+Moderate,0,8,PSO,0.0
+Moderate,0,9,PSO,0.0
+Moderate,0,10,PSO,0.0
+Moderate,0,11,PSO,0.2558453934829309
+Moderate,0,12,PSO,0.0
+Moderate,0,13,PSO,0.0
+Moderate,0,14,PSO,0.4045257446110727
+Moderate,0,15,PSO,0.0
+Moderate,0,16,PSO,0.0
+Moderate,0,17,PSO,0.0
+Moderate,0,18,PSO,0.2558453934829309
+Moderate,0,19,PSO,0.12679882649712756
+Moderate,0,20,PSO,0.0
+Moderate,0,21,PSO,0.0
+Moderate,0,22,PSO,0.0
+Moderate,0,23,PSO,0.0
+Moderate,0,24,PSO,0.2558453934829309
+Moderate,0,25,PSO,0.4045257446110727
+Moderate,0,26,PSO,0.0
+Moderate,0,27,PSO,0.2558453934829309
+Moderate,0,28,PSO,0.12679882649712756
+Moderate,0,29,PSO,0.4045257446110727
+Moderate,0,0,GWO,0.4045257446110727
+Moderate,0,1,GWO,0.49837183802038615
+Moderate,0,2,GWO,0.0
+Moderate,0,3,GWO,0.0
+Moderate,0,4,GWO,0.49837183802038615
+Moderate,0,5,GWO,0.0
+Moderate,0,6,GWO,0.0
+Moderate,0,7,GWO,0.0
+Moderate,0,8,GWO,0.2556722268253501
+Moderate,0,9,GWO,0.0
+Moderate,0,10,GWO,0.0
+Moderate,0,11,GWO,0.7611121272157775
+Moderate,0,12,GWO,0.0
+Moderate,0,13,GWO,0.0
+Moderate,0,14,GWO,0.0
+Moderate,0,15,GWO,0.4045257446110727
+Moderate,0,16,GWO,0.0
+Moderate,0,17,GWO,0.0
+Moderate,0,18,GWO,0.0
+Moderate,0,19,GWO,0.4611353884119145
+Moderate,0,20,GWO,0.4045257446110727
+Moderate,0,21,GWO,0.0
+Moderate,0,22,GWO,0.4464789229903403
+Moderate,0,23,GWO,0.0
+Moderate,0,24,GWO,0.0
+Moderate,0,25,GWO,0.0
+Moderate,0,26,GWO,0.12115823288060062
+Moderate,0,27,GWO,0.0
+Moderate,0,28,GWO,0.0
+Moderate,0,29,GWO,0.0
+Moderate,0,0,DE,0.0
+Moderate,0,1,DE,0.0
+Moderate,0,2,DE,0.0
+Moderate,0,3,DE,0.0
+Moderate,0,4,DE,0.0
+Moderate,0,5,DE,0.0
+Moderate,0,6,DE,0.0
+Moderate,0,7,DE,0.0
+Moderate,0,8,DE,0.0
+Moderate,0,9,DE,0.0
+Moderate,0,10,DE,0.0
+Moderate,0,11,DE,0.0
+Moderate,0,12,DE,0.0
+Moderate,0,13,DE,0.0
+Moderate,0,14,DE,0.0
+Moderate,0,15,DE,0.0
+Moderate,0,16,DE,0.0
+Moderate,0,17,DE,0.0
+Moderate,0,18,DE,0.0
+Moderate,0,19,DE,0.0
+Moderate,0,20,DE,0.0
+Moderate,0,21,DE,0.0
+Moderate,0,22,DE,0.0
+Moderate,0,23,DE,0.0
+Moderate,0,24,DE,0.0
+Moderate,0,25,DE,0.0
+Moderate,0,26,DE,0.0
+Moderate,0,27,DE,0.0
+Moderate,0,28,DE,0.0
+Moderate,0,29,DE,0.0
+Moderate,1,0,ILS-adapted,0.0
+Moderate,1,1,ILS-adapted,0.0
+Moderate,1,2,ILS-adapted,0.0
+Moderate,1,3,ILS-adapted,0.0
+Moderate,1,4,ILS-adapted,0.0
+Moderate,1,5,ILS-adapted,0.0
+Moderate,1,6,ILS-adapted,0.0
+Moderate,1,7,ILS-adapted,0.0
+Moderate,1,8,ILS-adapted,0.0
+Moderate,1,9,ILS-adapted,0.0
+Moderate,1,10,ILS-adapted,0.0
+Moderate,1,11,ILS-adapted,0.0
+Moderate,1,12,ILS-adapted,0.0
+Moderate,1,13,ILS-adapted,0.0
+Moderate,1,14,ILS-adapted,0.0
+Moderate,1,15,ILS-adapted,0.0
+Moderate,1,16,ILS-adapted,0.0
+Moderate,1,17,ILS-adapted,0.0
+Moderate,1,18,ILS-adapted,0.0
+Moderate,1,19,ILS-adapted,0.0
+Moderate,1,20,ILS-adapted,0.0
+Moderate,1,21,ILS-adapted,0.0
+Moderate,1,22,ILS-adapted,0.0
+Moderate,1,23,ILS-adapted,0.26728702895070394
+Moderate,1,24,ILS-adapted,0.0
+Moderate,1,25,ILS-adapted,0.0
+Moderate,1,26,ILS-adapted,0.0
+Moderate,1,27,ILS-adapted,0.0
+Moderate,1,28,ILS-adapted,0.0
+Moderate,1,29,ILS-adapted,0.0
+Moderate,1,0,FPSO-inspired,0.0
+Moderate,1,1,FPSO-inspired,0.09023679221465952
+Moderate,1,2,FPSO-inspired,0.0
+Moderate,1,3,FPSO-inspired,0.0
+Moderate,1,4,FPSO-inspired,0.0
+Moderate,1,5,FPSO-inspired,0.0
+Moderate,1,6,FPSO-inspired,0.26728702895070394
+Moderate,1,7,FPSO-inspired,0.09023679221465952
+Moderate,1,8,FPSO-inspired,0.0
+Moderate,1,9,FPSO-inspired,0.0
+Moderate,1,10,FPSO-inspired,0.0
+Moderate,1,11,FPSO-inspired,0.0
+Moderate,1,12,FPSO-inspired,0.09023679221465952
+Moderate,1,13,FPSO-inspired,0.26728702895070394
+Moderate,1,14,FPSO-inspired,0.0
+Moderate,1,15,FPSO-inspired,0.0
+Moderate,1,16,FPSO-inspired,0.0
+Moderate,1,17,FPSO-inspired,0.0
+Moderate,1,18,FPSO-inspired,0.0
+Moderate,1,19,FPSO-inspired,0.0
+Moderate,1,20,FPSO-inspired,0.26728702895070394
+Moderate,1,21,FPSO-inspired,0.0
+Moderate,1,22,FPSO-inspired,0.26728702895070394
+Moderate,1,23,FPSO-inspired,0.0
+Moderate,1,24,FPSO-inspired,0.0
+Moderate,1,25,FPSO-inspired,0.0
+Moderate,1,26,FPSO-inspired,0.0
+Moderate,1,27,FPSO-inspired,0.0
+Moderate,1,28,FPSO-inspired,0.0
+Moderate,1,29,FPSO-inspired,0.5687740469083145
+Moderate,1,0,PSO,0.0
+Moderate,1,1,PSO,0.0
+Moderate,1,2,PSO,0.0
+Moderate,1,3,PSO,0.0
+Moderate,1,4,PSO,0.5960017023065411
+Moderate,1,5,PSO,0.26728702895070394
+Moderate,1,6,PSO,0.26728702895070394
+Moderate,1,7,PSO,0.0
+Moderate,1,8,PSO,0.26728702895070394
+Moderate,1,9,PSO,0.0
+Moderate,1,10,PSO,0.0
+Moderate,1,11,PSO,0.26728702895070394
+Moderate,1,12,PSO,1.006726723362651
+Moderate,1,13,PSO,0.5687740469083145
+Moderate,1,14,PSO,0.0
+Moderate,1,15,PSO,0.0
+Moderate,1,16,PSO,0.0
+Moderate,1,17,PSO,0.0
+Moderate,1,18,PSO,0.0
+Moderate,1,19,PSO,0.0
+Moderate,1,20,PSO,0.0
+Moderate,1,21,PSO,0.26728702895070394
+Moderate,1,22,PSO,0.0
+Moderate,1,23,PSO,0.0
+Moderate,1,24,PSO,0.0
+Moderate,1,25,PSO,0.0
+Moderate,1,26,PSO,0.0
+Moderate,1,27,PSO,0.0
+Moderate,1,28,PSO,0.0
+Moderate,1,29,PSO,0.0
+Moderate,1,0,GWO,0.0
+Moderate,1,1,GWO,0.26728702895070394
+Moderate,1,2,GWO,0.26728702895070394
+Moderate,1,3,GWO,0.0
+Moderate,1,4,GWO,1.0969635155773232
+Moderate,1,5,GWO,0.0
+Moderate,1,6,GWO,0.0
+Moderate,1,7,GWO,0.26728702895070394
+Moderate,1,8,GWO,0.0
+Moderate,1,9,GWO,0.0
+Moderate,1,10,GWO,0.0
+Moderate,1,11,GWO,0.0
+Moderate,1,12,GWO,0.33029616576716203
+Moderate,1,13,GWO,0.0
+Moderate,1,14,GWO,1.2762454597928274
+Moderate,1,15,GWO,0.26728702895070394
+Moderate,1,16,GWO,0.0
+Moderate,1,17,GWO,0.0
+Moderate,1,18,GWO,0.0
+Moderate,1,19,GWO,1.365224787357445
+Moderate,1,20,GWO,0.0
+Moderate,1,21,GWO,0.0
+Moderate,1,22,GWO,0.0
+Moderate,1,23,GWO,1.0642263488191113
+Moderate,1,24,GWO,0.0
+Moderate,1,25,GWO,0.0
+Moderate,1,26,GWO,0.26728702895070394
+Moderate,1,27,GWO,0.26728702895070394
+Moderate,1,28,GWO,0.0
+Moderate,1,29,GWO,0.0
+Moderate,1,0,DE,0.0
+Moderate,1,1,DE,0.0
+Moderate,1,2,DE,0.0
+Moderate,1,3,DE,0.0
+Moderate,1,4,DE,0.0
+Moderate,1,5,DE,0.0
+Moderate,1,6,DE,0.0
+Moderate,1,7,DE,0.0
+Moderate,1,8,DE,0.0
+Moderate,1,9,DE,0.0
+Moderate,1,10,DE,0.0
+Moderate,1,11,DE,0.0
+Moderate,1,12,DE,0.09023679221465952
+Moderate,1,13,DE,0.0
+Moderate,1,14,DE,0.0
+Moderate,1,15,DE,0.0
+Moderate,1,16,DE,0.0
+Moderate,1,17,DE,0.0
+Moderate,1,18,DE,0.0
+Moderate,1,19,DE,0.0
+Moderate,1,20,DE,0.0
+Moderate,1,21,DE,0.0
+Moderate,1,22,DE,0.0
+Moderate,1,23,DE,0.0
+Moderate,1,24,DE,0.0
+Moderate,1,25,DE,0.0
+Moderate,1,26,DE,0.0
+Moderate,1,27,DE,0.0
+Moderate,1,28,DE,0.0
+Moderate,1,29,DE,0.0
+Moderate,2,0,ILS-adapted,0.06397842154379334
+Moderate,2,1,ILS-adapted,0.0
+Moderate,2,2,ILS-adapted,0.0
+Moderate,2,3,ILS-adapted,0.044418051320947984
+Moderate,2,4,ILS-adapted,0.044418051320947984
+Moderate,2,5,ILS-adapted,0.16308003964247317
+Moderate,2,6,ILS-adapted,0.0
+Moderate,2,7,ILS-adapted,0.0
+Moderate,2,8,ILS-adapted,0.0
+Moderate,2,9,ILS-adapted,0.0
+Moderate,2,10,ILS-adapted,0.0
+Moderate,2,11,ILS-adapted,0.0
+Moderate,2,12,ILS-adapted,0.0
+Moderate,2,13,ILS-adapted,0.044418051320947984
+Moderate,2,14,ILS-adapted,0.0
+Moderate,2,15,ILS-adapted,0.0
+Moderate,2,16,ILS-adapted,0.0
+Moderate,2,17,ILS-adapted,0.0
+Moderate,2,18,ILS-adapted,0.0
+Moderate,2,19,ILS-adapted,0.0
+Moderate,2,20,ILS-adapted,0.0
+Moderate,2,21,ILS-adapted,0.0
+Moderate,2,22,ILS-adapted,0.044418051320947984
+Moderate,2,23,ILS-adapted,0.0
+Moderate,2,24,ILS-adapted,0.0
+Moderate,2,25,ILS-adapted,0.044418051320947984
+Moderate,2,26,ILS-adapted,0.0
+Moderate,2,27,ILS-adapted,0.0
+Moderate,2,28,ILS-adapted,0.0
+Moderate,2,29,ILS-adapted,0.0
+Moderate,2,0,FPSO-inspired,0.0
+Moderate,2,1,FPSO-inspired,0.0
+Moderate,2,2,FPSO-inspired,0.0
+Moderate,2,3,FPSO-inspired,0.0
+Moderate,2,4,FPSO-inspired,0.0
+Moderate,2,5,FPSO-inspired,0.0
+Moderate,2,6,FPSO-inspired,0.044418051320947984
+Moderate,2,7,FPSO-inspired,0.0
+Moderate,2,8,FPSO-inspired,0.044418051320947984
+Moderate,2,9,FPSO-inspired,0.0
+Moderate,2,10,FPSO-inspired,0.0
+Moderate,2,11,FPSO-inspired,0.044418051320947984
+Moderate,2,12,FPSO-inspired,0.0
+Moderate,2,13,FPSO-inspired,0.0
+Moderate,2,14,FPSO-inspired,0.044418051320947984
+Moderate,2,15,FPSO-inspired,0.044418051320947984
+Moderate,2,16,FPSO-inspired,0.05599249029499415
+Moderate,2,17,FPSO-inspired,0.0
+Moderate,2,18,FPSO-inspired,0.16308003964247317
+Moderate,2,19,FPSO-inspired,0.0
+Moderate,2,20,FPSO-inspired,0.0
+Moderate,2,21,FPSO-inspired,0.044418051320947984
+Moderate,2,22,FPSO-inspired,0.16308003964247317
+Moderate,2,23,FPSO-inspired,0.2190725299374122
+Moderate,2,24,FPSO-inspired,0.044418051320947984
+Moderate,2,25,FPSO-inspired,0.0
+Moderate,2,26,FPSO-inspired,0.0
+Moderate,2,27,FPSO-inspired,0.0
+Moderate,2,28,FPSO-inspired,0.0
+Moderate,2,29,FPSO-inspired,0.044418051320947984
+Moderate,2,0,PSO,0.0
+Moderate,2,1,PSO,0.044418051320947984
+Moderate,2,2,PSO,0.044418051320947984
+Moderate,2,3,PSO,0.0
+Moderate,2,4,PSO,0.0
+Moderate,2,5,PSO,0.0
+Moderate,2,6,PSO,0.0
+Moderate,2,7,PSO,0.0
+Moderate,2,8,PSO,0.0
+Moderate,2,9,PSO,0.044418051320947984
+Moderate,2,10,PSO,0.0
+Moderate,2,11,PSO,0.0
+Moderate,2,12,PSO,0.0
+Moderate,2,13,PSO,0.0
+Moderate,2,14,PSO,0.044418051320947984
+Moderate,2,15,PSO,0.05599249029499415
+Moderate,2,16,PSO,0.0
+Moderate,2,17,PSO,0.044418051320947984
+Moderate,2,18,PSO,0.0
+Moderate,2,19,PSO,0.0
+Moderate,2,20,PSO,0.0
+Moderate,2,21,PSO,0.0
+Moderate,2,22,PSO,0.0
+Moderate,2,23,PSO,0.0
+Moderate,2,24,PSO,0.0
+Moderate,2,25,PSO,0.06397842154379334
+Moderate,2,26,PSO,0.0
+Moderate,2,27,PSO,0.0
+Moderate,2,28,PSO,0.05599249029499415
+Moderate,2,29,PSO,0.0
+Moderate,2,0,GWO,0.044418051320947984
+Moderate,2,1,GWO,0.044418051320947984
+Moderate,2,2,GWO,0.044418051320947984
+Moderate,2,3,GWO,0.0
+Moderate,2,4,GWO,0.05599249029499415
+Moderate,2,5,GWO,0.044418051320947984
+Moderate,2,6,GWO,0.05599249029499415
+Moderate,2,7,GWO,0.2190725299374122
+Moderate,2,8,GWO,0.24614292277141742
+Moderate,2,9,GWO,0.0
+Moderate,2,10,GWO,0.0
+Moderate,2,11,GWO,0.05599249029499415
+Moderate,2,12,GWO,0.0
+Moderate,2,13,GWO,0.05599249029499415
+Moderate,2,14,GWO,0.05599249029499415
+Moderate,2,15,GWO,0.0
+Moderate,2,16,GWO,0.05599249029499415
+Moderate,2,17,GWO,0.05599249029499415
+Moderate,2,18,GWO,0.044418051320947984
+Moderate,2,19,GWO,0.0
+Moderate,2,20,GWO,0.044418051320947984
+Moderate,2,21,GWO,0.0
+Moderate,2,22,GWO,0.32695277806733836
+Moderate,2,23,GWO,0.0
+Moderate,2,24,GWO,0.044418051320947984
+Moderate,2,25,GWO,0.0
+Moderate,2,26,GWO,0.0
+Moderate,2,27,GWO,0.044418051320947984
+Moderate,2,28,GWO,0.044418051320947984
+Moderate,2,29,GWO,0.0
+Moderate,2,0,DE,0.0
+Moderate,2,1,DE,0.0
+Moderate,2,2,DE,0.0
+Moderate,2,3,DE,0.0
+Moderate,2,4,DE,0.044418051320947984
+Moderate,2,5,DE,0.044418051320947984
+Moderate,2,6,DE,0.044418051320947984
+Moderate,2,7,DE,0.044418051320947984
+Moderate,2,8,DE,0.0
+Moderate,2,9,DE,0.0
+Moderate,2,10,DE,0.0
+Moderate,2,11,DE,0.16308003964247317
+Moderate,2,12,DE,0.0
+Moderate,2,13,DE,0.044418051320947984
+Moderate,2,14,DE,0.07048511977202862
+Moderate,2,15,DE,0.0
+Moderate,2,16,DE,0.0
+Moderate,2,17,DE,0.0
+Moderate,2,18,DE,0.0
+Moderate,2,19,DE,0.0
+Moderate,2,20,DE,0.05599249029499415
+Moderate,2,21,DE,0.0
+Moderate,2,22,DE,0.0
+Moderate,2,23,DE,0.0
+Moderate,2,24,DE,0.0
+Moderate,2,25,DE,0.044418051320947984
+Moderate,2,26,DE,0.23426982642907185
+Moderate,2,27,DE,0.0
+Moderate,2,28,DE,0.0
+Moderate,2,29,DE,0.0
+Moderate,3,0,ILS-adapted,0.0
+Moderate,3,1,ILS-adapted,0.0
+Moderate,3,2,ILS-adapted,0.13140618174954394
+Moderate,3,3,ILS-adapted,0.0
+Moderate,3,4,ILS-adapted,0.0
+Moderate,3,5,ILS-adapted,0.0
+Moderate,3,6,ILS-adapted,0.0
+Moderate,3,7,ILS-adapted,0.0
+Moderate,3,8,ILS-adapted,0.0
+Moderate,3,9,ILS-adapted,0.0
+Moderate,3,10,ILS-adapted,0.0
+Moderate,3,11,ILS-adapted,0.13140618174954394
+Moderate,3,12,ILS-adapted,0.0
+Moderate,3,13,ILS-adapted,0.13140618174954394
+Moderate,3,14,ILS-adapted,0.0
+Moderate,3,15,ILS-adapted,0.13140618174954394
+Moderate,3,16,ILS-adapted,0.0
+Moderate,3,17,ILS-adapted,0.11042657599545033
+Moderate,3,18,ILS-adapted,0.11042657599545033
+Moderate,3,19,ILS-adapted,0.0
+Moderate,3,20,ILS-adapted,0.0
+Moderate,3,21,ILS-adapted,0.0
+Moderate,3,22,ILS-adapted,0.0
+Moderate,3,23,ILS-adapted,0.11042657599545033
+Moderate,3,24,ILS-adapted,0.0
+Moderate,3,25,ILS-adapted,0.0
+Moderate,3,26,ILS-adapted,0.0
+Moderate,3,27,ILS-adapted,0.0
+Moderate,3,28,ILS-adapted,0.0
+Moderate,3,29,ILS-adapted,0.13140618174954394
+Moderate,3,0,FPSO-inspired,0.0
+Moderate,3,1,FPSO-inspired,0.13365048311636962
+Moderate,3,2,FPSO-inspired,0.13365048311636962
+Moderate,3,3,FPSO-inspired,0.0
+Moderate,3,4,FPSO-inspired,0.0
+Moderate,3,5,FPSO-inspired,0.13140618174954394
+Moderate,3,6,FPSO-inspired,0.0
+Moderate,3,7,FPSO-inspired,0.13140618174954394
+Moderate,3,8,FPSO-inspired,0.0
+Moderate,3,9,FPSO-inspired,0.13365048311636962
+Moderate,3,10,FPSO-inspired,0.0
+Moderate,3,11,FPSO-inspired,0.0
+Moderate,3,12,FPSO-inspired,0.13140618174954394
+Moderate,3,13,FPSO-inspired,0.0
+Moderate,3,14,FPSO-inspired,0.0
+Moderate,3,15,FPSO-inspired,0.0
+Moderate,3,16,FPSO-inspired,0.0
+Moderate,3,17,FPSO-inspired,0.0
+Moderate,3,18,FPSO-inspired,0.0
+Moderate,3,19,FPSO-inspired,0.20796975852868468
+Moderate,3,20,FPSO-inspired,0.0
+Moderate,3,21,FPSO-inspired,0.13365048311636962
+Moderate,3,22,FPSO-inspired,0.0
+Moderate,3,23,FPSO-inspired,0.13365048311636962
+Moderate,3,24,FPSO-inspired,0.0
+Moderate,3,25,FPSO-inspired,0.0
+Moderate,3,26,FPSO-inspired,0.0
+Moderate,3,27,FPSO-inspired,0.0
+Moderate,3,28,FPSO-inspired,0.13365048311636962
+Moderate,3,29,FPSO-inspired,0.13365048311636962
+Moderate,3,0,PSO,0.0
+Moderate,3,1,PSO,0.20796975852868468
+Moderate,3,2,PSO,0.0
+Moderate,3,3,PSO,0.0
+Moderate,3,4,PSO,0.0
+Moderate,3,5,PSO,0.0
+Moderate,3,6,PSO,0.13140618174954394
+Moderate,3,7,PSO,0.0
+Moderate,3,8,PSO,0.0
+Moderate,3,9,PSO,0.0
+Moderate,3,10,PSO,0.13140618174954394
+Moderate,3,11,PSO,0.0
+Moderate,3,12,PSO,0.4347099203071746
+Moderate,3,13,PSO,0.0
+Moderate,3,14,PSO,0.0
+Moderate,3,15,PSO,0.13140618174954394
+Moderate,3,16,PSO,0.13140618174954394
+Moderate,3,17,PSO,0.13140618174954394
+Moderate,3,18,PSO,0.0
+Moderate,3,19,PSO,0.13365048311636962
+Moderate,3,20,PSO,0.13140618174954394
+Moderate,3,21,PSO,0.13140618174954394
+Moderate,3,22,PSO,0.13140618174954394
+Moderate,3,23,PSO,0.13140618174954394
+Moderate,3,24,PSO,0.0
+Moderate,3,25,PSO,0.13140618174954394
+Moderate,3,26,PSO,0.0
+Moderate,3,27,PSO,0.13365048311636962
+Moderate,3,28,PSO,0.13365048311636962
+Moderate,3,29,PSO,0.0
+Moderate,3,0,GWO,0.20796975852868468
+Moderate,3,1,GWO,0.5199831503048495
+Moderate,3,2,GWO,0.20796975852868468
+Moderate,3,3,GWO,0.13365048311636962
+Moderate,3,4,GWO,0.0
+Moderate,3,5,GWO,0.20796975852868468
+Moderate,3,6,GWO,0.0
+Moderate,3,7,GWO,0.24407705911185104
+Moderate,3,8,GWO,0.0
+Moderate,3,9,GWO,0.0
+Moderate,3,10,GWO,0.4347099203071746
+Moderate,3,11,GWO,0.0
+Moderate,3,12,GWO,0.13140618174954394
+Moderate,3,13,GWO,0.11042657599545033
+Moderate,3,14,GWO,0.13365048311636962
+Moderate,3,15,GWO,0.13140618174954394
+Moderate,3,16,GWO,0.0
+Moderate,3,17,GWO,0.2679314130291973
+Moderate,3,18,GWO,0.20796975852868468
+Moderate,3,19,GWO,0.13140618174954394
+Moderate,3,20,GWO,0.0
+Moderate,3,21,GWO,0.0
+Moderate,3,22,GWO,0.0
+Moderate,3,23,GWO,0.0
+Moderate,3,24,GWO,0.13140618174954394
+Moderate,3,25,GWO,0.11042657599545033
+Moderate,3,26,GWO,0.5251658122300876
+Moderate,3,27,GWO,0.4938665171282122
+Moderate,3,28,GWO,0.11042657599545033
+Moderate,3,29,GWO,0.20796975852868468
+Moderate,3,0,DE,0.0
+Moderate,3,1,DE,0.0
+Moderate,3,2,DE,0.0
+Moderate,3,3,DE,0.0
+Moderate,3,4,DE,0.0
+Moderate,3,5,DE,0.0
+Moderate,3,6,DE,0.0
+Moderate,3,7,DE,0.0
+Moderate,3,8,DE,0.0
+Moderate,3,9,DE,0.0
+Moderate,3,10,DE,0.0
+Moderate,3,11,DE,0.0
+Moderate,3,12,DE,0.0
+Moderate,3,13,DE,0.0
+Moderate,3,14,DE,0.0
+Moderate,3,15,DE,0.0
+Moderate,3,16,DE,0.13365048311636962
+Moderate,3,17,DE,0.0
+Moderate,3,18,DE,0.0
+Moderate,3,19,DE,0.0
+Moderate,3,20,DE,0.0
+Moderate,3,21,DE,0.0
+Moderate,3,22,DE,0.0
+Moderate,3,23,DE,0.0
+Moderate,3,24,DE,0.0
+Moderate,3,25,DE,0.0
+Moderate,3,26,DE,0.0
+Moderate,3,27,DE,0.0
+Moderate,3,28,DE,0.0
+Moderate,3,29,DE,0.0
+Moderate,4,0,ILS-adapted,0.018191979895932013
+Moderate,4,1,ILS-adapted,0.038226983623044324
+Moderate,4,2,ILS-adapted,0.0
+Moderate,4,3,ILS-adapted,0.0
+Moderate,4,4,ILS-adapted,0.0
+Moderate,4,5,ILS-adapted,0.0
+Moderate,4,6,ILS-adapted,0.0
+Moderate,4,7,ILS-adapted,0.0
+Moderate,4,8,ILS-adapted,0.0
+Moderate,4,9,ILS-adapted,0.0
+Moderate,4,10,ILS-adapted,0.018191979895932013
+Moderate,4,11,ILS-adapted,0.0
+Moderate,4,12,ILS-adapted,0.0
+Moderate,4,13,ILS-adapted,0.0
+Moderate,4,14,ILS-adapted,0.0
+Moderate,4,15,ILS-adapted,0.018191979895932013
+Moderate,4,16,ILS-adapted,0.0
+Moderate,4,17,ILS-adapted,0.0
+Moderate,4,18,ILS-adapted,0.0
+Moderate,4,19,ILS-adapted,0.0
+Moderate,4,20,ILS-adapted,0.0
+Moderate,4,21,ILS-adapted,0.018191979895932013
+Moderate,4,22,ILS-adapted,0.018191979895932013
+Moderate,4,23,ILS-adapted,0.0
+Moderate,4,24,ILS-adapted,0.02003500372715105
+Moderate,4,25,ILS-adapted,0.02003500372715105
+Moderate,4,26,ILS-adapted,0.0
+Moderate,4,27,ILS-adapted,0.0
+Moderate,4,28,ILS-adapted,0.05290679060482581
+Moderate,4,29,ILS-adapted,0.0
+Moderate,4,0,FPSO-inspired,0.055895008999219585
+Moderate,4,1,FPSO-inspired,0.0
+Moderate,4,2,FPSO-inspired,0.0
+Moderate,4,3,FPSO-inspired,0.0
+Moderate,4,4,FPSO-inspired,0.0
+Moderate,4,5,FPSO-inspired,0.0
+Moderate,4,6,FPSO-inspired,0.055895008999219585
+Moderate,4,7,FPSO-inspired,0.02003500372715105
+Moderate,4,8,FPSO-inspired,0.0
+Moderate,4,9,FPSO-inspired,0.0
+Moderate,4,10,FPSO-inspired,0.0
+Moderate,4,11,FPSO-inspired,0.02003500372715105
+Moderate,4,12,FPSO-inspired,0.02003500372715105
+Moderate,4,13,FPSO-inspired,0.02003500372715105
+Moderate,4,14,FPSO-inspired,0.0
+Moderate,4,15,FPSO-inspired,0.18671374364721785
+Moderate,4,16,FPSO-inspired,0.0
+Moderate,4,17,FPSO-inspired,0.02003500372715105
+Moderate,4,18,FPSO-inspired,0.02003500372715105
+Moderate,4,19,FPSO-inspired,0.02003500372715105
+Moderate,4,20,FPSO-inspired,0.028309021858269966
+Moderate,4,21,FPSO-inspired,0.02003500372715105
+Moderate,4,22,FPSO-inspired,0.02003500372715105
+Moderate,4,23,FPSO-inspired,0.02003500372715105
+Moderate,4,24,FPSO-inspired,0.0
+Moderate,4,25,FPSO-inspired,0.0
+Moderate,4,26,FPSO-inspired,0.0
+Moderate,4,27,FPSO-inspired,0.0
+Moderate,4,28,FPSO-inspired,0.0
+Moderate,4,29,FPSO-inspired,0.0
+Moderate,4,0,PSO,0.0
+Moderate,4,1,PSO,0.028309021858269966
+Moderate,4,2,PSO,0.028309021858269966
+Moderate,4,3,PSO,0.018191979895932013
+Moderate,4,4,PSO,0.0
+Moderate,4,5,PSO,0.055895008999219585
+Moderate,4,6,PSO,0.055895008999219585
+Moderate,4,7,PSO,0.0
+Moderate,4,8,PSO,0.0
+Moderate,4,9,PSO,0.02003500372715105
+Moderate,4,10,PSO,0.06416902713033851
+Moderate,4,11,PSO,0.02003500372715105
+Moderate,4,12,PSO,0.0
+Moderate,4,13,PSO,0.0
+Moderate,4,14,PSO,0.055895008999219585
+Moderate,4,15,PSO,0.0
+Moderate,4,16,PSO,0.055895008999219585
+Moderate,4,17,PSO,0.0
+Moderate,4,18,PSO,0.06416902713033851
+Moderate,4,19,PSO,0.0
+Moderate,4,20,PSO,0.055895008999219585
+Moderate,4,21,PSO,0.06416902713033851
+Moderate,4,22,PSO,0.028309021858269966
+Moderate,4,23,PSO,0.02003500372715105
+Moderate,4,24,PSO,0.0
+Moderate,4,25,PSO,0.028309021858269966
+Moderate,4,26,PSO,0.02003500372715105
+Moderate,4,27,PSO,0.055895008999219585
+Moderate,4,28,PSO,0.028309021858269966
+Moderate,4,29,PSO,0.055895008999219585
+Moderate,4,0,GWO,0.26496107876151864
+Moderate,4,1,GWO,0.02003500372715105
+Moderate,4,2,GWO,0.02003500372715105
+Moderate,4,3,GWO,0.02003500372715105
+Moderate,4,4,GWO,0.028309021858269966
+Moderate,4,5,GWO,0.018191979895932013
+Moderate,4,6,GWO,0.055895008999219585
+Moderate,4,7,GWO,0.0
+Moderate,4,8,GWO,0.02003500372715105
+Moderate,4,9,GWO,0.18671374364721785
+Moderate,4,10,GWO,0.14152157222755996
+Moderate,4,11,GWO,0.2902120911632713
+Moderate,4,12,GWO,0.09554452499314053
+Moderate,4,13,GWO,0.038226983623044324
+Moderate,4,14,GWO,0.055895008999219585
+Moderate,4,15,GWO,0.028309021858269966
+Moderate,4,16,GWO,0.02003500372715105
+Moderate,4,17,GWO,0.028309021858269966
+Moderate,4,18,GWO,0.028309021858269966
+Moderate,4,19,GWO,0.018191979895932013
+Moderate,4,20,GWO,0.07735254509724727
+Moderate,4,21,GWO,0.028309021858269966
+Moderate,4,22,GWO,0.02003500372715105
+Moderate,4,23,GWO,0.18671374364721785
+Moderate,4,24,GWO,0.02003500372715105
+Moderate,4,25,GWO,0.055895008999219585
+Moderate,4,26,GWO,0.06356752813254515
+Moderate,4,27,GWO,0.0
+Moderate,4,28,GWO,0.0
+Moderate,4,29,GWO,0.0
+Moderate,4,0,DE,0.0
+Moderate,4,1,DE,0.018191979895932013
+Moderate,4,2,DE,0.0
+Moderate,4,3,DE,0.0
+Moderate,4,4,DE,0.0
+Moderate,4,5,DE,0.018191979895932013
+Moderate,4,6,DE,0.0
+Moderate,4,7,DE,0.0
+Moderate,4,8,DE,0.0
+Moderate,4,9,DE,0.0
+Moderate,4,10,DE,0.0
+Moderate,4,11,DE,0.055895008999219585
+Moderate,4,12,DE,0.0
+Moderate,4,13,DE,0.0
+Moderate,4,14,DE,0.05290679060482581
+Moderate,4,15,DE,0.02003500372715105
+Moderate,4,16,DE,0.038226983623044324
+Moderate,4,17,DE,0.038226983623044324
+Moderate,4,18,DE,0.06356752813254515
+Moderate,4,19,DE,0.028309021858269966
+Moderate,4,20,DE,0.018191979895932013
+Moderate,4,21,DE,0.0
+Moderate,4,22,DE,0.02003500372715105
+Moderate,4,23,DE,0.0
+Moderate,4,24,DE,0.018191979895932013
+Moderate,4,25,DE,0.018191979895932013
+Moderate,4,26,DE,0.06416902713033851
+Moderate,4,27,DE,0.02003500372715105
+Moderate,4,28,DE,0.02003500372715105
+Moderate,4,29,DE,0.038226983623044324
+Severe,0,0,ILS-adapted,0.0
+Severe,0,1,ILS-adapted,0.0014897446338236443
+Severe,0,2,ILS-adapted,0.0
+Severe,0,3,ILS-adapted,0.0
+Severe,0,4,ILS-adapted,0.13744164464618086
+Severe,0,5,ILS-adapted,0.0
+Severe,0,6,ILS-adapted,0.0
+Severe,0,7,ILS-adapted,0.0014897446338236443
+Severe,0,8,ILS-adapted,0.0
+Severe,0,9,ILS-adapted,0.0
+Severe,0,10,ILS-adapted,0.0014897446338236443
+Severe,0,11,ILS-adapted,0.0
+Severe,0,12,ILS-adapted,0.0014897446338236443
+Severe,0,13,ILS-adapted,0.0014897446338236443
+Severe,0,14,ILS-adapted,0.0
+Severe,0,15,ILS-adapted,0.0014897446338236443
+Severe,0,16,ILS-adapted,0.0014897446338236443
+Severe,0,17,ILS-adapted,0.0
+Severe,0,18,ILS-adapted,0.0014897446338236443
+Severe,0,19,ILS-adapted,0.0
+Severe,0,20,ILS-adapted,0.0014897446338236443
+Severe,0,21,ILS-adapted,0.0014897446338236443
+Severe,0,22,ILS-adapted,0.0
+Severe,0,23,ILS-adapted,0.0014897446338236443
+Severe,0,24,ILS-adapted,0.0
+Severe,0,25,ILS-adapted,0.0014897446338236443
+Severe,0,26,ILS-adapted,0.0
+Severe,0,27,ILS-adapted,0.0
+Severe,0,28,ILS-adapted,0.0
+Severe,0,29,ILS-adapted,0.0
+Severe,0,0,FPSO-inspired,0.0
+Severe,0,1,FPSO-inspired,0.0014897446338236443
+Severe,0,2,FPSO-inspired,0.0
+Severe,0,3,FPSO-inspired,0.0
+Severe,0,4,FPSO-inspired,0.0
+Severe,0,5,FPSO-inspired,0.13744164464618086
+Severe,0,6,FPSO-inspired,0.0014897446338236443
+Severe,0,7,FPSO-inspired,0.0
+Severe,0,8,FPSO-inspired,0.0
+Severe,0,9,FPSO-inspired,0.0014897446338236443
+Severe,0,10,FPSO-inspired,0.0
+Severe,0,11,FPSO-inspired,0.0014897446338236443
+Severe,0,12,FPSO-inspired,0.0
+Severe,0,13,FPSO-inspired,0.0
+Severe,0,14,FPSO-inspired,0.0
+Severe,0,15,FPSO-inspired,0.0
+Severe,0,16,FPSO-inspired,0.0
+Severe,0,17,FPSO-inspired,0.0
+Severe,0,18,FPSO-inspired,0.0
+Severe,0,19,FPSO-inspired,0.0014897446338236443
+Severe,0,20,FPSO-inspired,0.5241928571010075
+Severe,0,21,FPSO-inspired,0.0
+Severe,0,22,FPSO-inspired,0.0
+Severe,0,23,FPSO-inspired,0.5241928571010075
+Severe,0,24,FPSO-inspired,0.0
+Severe,0,25,FPSO-inspired,0.0014897446338236443
+Severe,0,26,FPSO-inspired,0.0
+Severe,0,27,FPSO-inspired,0.13744164464618086
+Severe,0,28,FPSO-inspired,0.0
+Severe,0,29,FPSO-inspired,0.0
+Severe,0,0,PSO,0.0
+Severe,0,1,PSO,0.0
+Severe,0,2,PSO,0.0
+Severe,0,3,PSO,0.0014897446338236443
+Severe,0,4,PSO,0.6553611208446989
+Severe,0,5,PSO,0.0
+Severe,0,6,PSO,0.0
+Severe,0,7,PSO,0.0014897446338236443
+Severe,0,8,PSO,0.0014897446338236443
+Severe,0,9,PSO,0.5241928571010075
+Severe,0,10,PSO,0.0
+Severe,0,11,PSO,0.0
+Severe,0,12,PSO,0.0
+Severe,0,13,PSO,0.0
+Severe,0,14,PSO,0.0
+Severe,0,15,PSO,0.0
+Severe,0,16,PSO,0.0
+Severe,0,17,PSO,0.0
+Severe,0,18,PSO,0.0
+Severe,0,19,PSO,0.0
+Severe,0,20,PSO,0.0
+Severe,0,21,PSO,0.0
+Severe,0,22,PSO,0.0
+Severe,0,23,PSO,0.6568508654785702
+Severe,0,24,PSO,0.0
+Severe,0,25,PSO,0.0
+Severe,0,26,PSO,0.5241928571010075
+Severe,0,27,PSO,0.0
+Severe,0,28,PSO,0.13744164464618086
+Severe,0,29,PSO,0.0
+Severe,0,0,GWO,0.0
+Severe,0,1,GWO,0.5256826017348787
+Severe,0,2,GWO,0.0014897446338236443
+Severe,0,3,GWO,0.0
+Severe,0,4,GWO,0.0014897446338236443
+Severe,0,5,GWO,0.0014897446338236443
+Severe,0,6,GWO,0.0014897446338236443
+Severe,0,7,GWO,0.6256717791926845
+Severe,0,8,GWO,0.0
+Severe,0,9,GWO,0.7698338668589669
+Severe,0,10,GWO,0.5762825286817
+Severe,0,11,GWO,0.7427338486252308
+Severe,0,12,GWO,0.0014897446338236443
+Severe,0,13,GWO,0.0
+Severe,0,14,GWO,0.0014897446338236443
+Severe,0,15,GWO,0.0
+Severe,0,16,GWO,0.0014897446338236443
+Severe,0,17,GWO,0.0014897446338236443
+Severe,0,18,GWO,0.0014897446338236443
+Severe,0,19,GWO,0.0014897446338236443
+Severe,0,20,GWO,0.13744164464618086
+Severe,0,21,GWO,0.0
+Severe,0,22,GWO,0.0
+Severe,0,23,GWO,0.0
+Severe,0,24,GWO,0.0014897446338236443
+Severe,0,25,GWO,0.0
+Severe,0,26,GWO,0.0014897446338236443
+Severe,0,27,GWO,0.0
+Severe,0,28,GWO,0.0
+Severe,0,29,GWO,0.0
+Severe,0,0,DE,0.0
+Severe,0,1,DE,0.0
+Severe,0,2,DE,0.0
+Severe,0,3,DE,0.0014897446338236443
+Severe,0,4,DE,0.0
+Severe,0,5,DE,0.0
+Severe,0,6,DE,0.0
+Severe,0,7,DE,0.0
+Severe,0,8,DE,0.0014897446338236443
+Severe,0,9,DE,0.0
+Severe,0,10,DE,0.0
+Severe,0,11,DE,0.0014897446338236443
+Severe,0,12,DE,0.0
+Severe,0,13,DE,0.0
+Severe,0,14,DE,0.0
+Severe,0,15,DE,0.0
+Severe,0,16,DE,0.0
+Severe,0,17,DE,0.0
+Severe,0,18,DE,0.0
+Severe,0,19,DE,0.0
+Severe,0,20,DE,0.0014897446338236443
+Severe,0,21,DE,0.0
+Severe,0,22,DE,0.0014897446338236443
+Severe,0,23,DE,0.0
+Severe,0,24,DE,0.0014897446338236443
+Severe,0,25,DE,0.0
+Severe,0,26,DE,0.0
+Severe,0,27,DE,0.0014897446338236443
+Severe,0,28,DE,0.0
+Severe,0,29,DE,0.0014897446338236443
+Severe,1,0,ILS-adapted,0.024753428229715702
+Severe,1,1,ILS-adapted,0.028811126195693836
+Severe,1,2,ILS-adapted,0.0
+Severe,1,3,ILS-adapted,0.0
+Severe,1,4,ILS-adapted,0.0
+Severe,1,5,ILS-adapted,0.028811126195693836
+Severe,1,6,ILS-adapted,0.0
+Severe,1,7,ILS-adapted,0.028811126195693836
+Severe,1,8,ILS-adapted,0.09183674612618103
+Severe,1,9,ILS-adapted,0.0
+Severe,1,10,ILS-adapted,0.028811126195693836
+Severe,1,11,ILS-adapted,0.0
+Severe,1,12,ILS-adapted,0.028811126195693836
+Severe,1,13,ILS-adapted,0.0
+Severe,1,14,ILS-adapted,0.0
+Severe,1,15,ILS-adapted,0.0
+Severe,1,16,ILS-adapted,0.028811126195693836
+Severe,1,17,ILS-adapted,0.028811126195693836
+Severe,1,18,ILS-adapted,0.028811126195693836
+Severe,1,19,ILS-adapted,0.0
+Severe,1,20,ILS-adapted,0.028811126195693836
+Severe,1,21,ILS-adapted,0.024753428229715702
+Severe,1,22,ILS-adapted,0.0
+Severe,1,23,ILS-adapted,0.0
+Severe,1,24,ILS-adapted,0.024753428229715702
+Severe,1,25,ILS-adapted,0.028811126195693836
+Severe,1,26,ILS-adapted,0.0
+Severe,1,27,ILS-adapted,0.0
+Severe,1,28,ILS-adapted,0.0
+Severe,1,29,ILS-adapted,0.0
+Severe,1,0,FPSO-inspired,0.0
+Severe,1,1,FPSO-inspired,0.028811126195693836
+Severe,1,2,FPSO-inspired,0.11013649346641863
+Severe,1,3,FPSO-inspired,0.0
+Severe,1,4,FPSO-inspired,0.0
+Severe,1,5,FPSO-inspired,0.028811126195693836
+Severe,1,6,FPSO-inspired,0.0
+Severe,1,7,FPSO-inspired,0.11013649346641863
+Severe,1,8,FPSO-inspired,0.028811126195693836
+Severe,1,9,FPSO-inspired,0.0
+Severe,1,10,FPSO-inspired,0.0
+Severe,1,11,FPSO-inspired,0.0
+Severe,1,12,FPSO-inspired,0.028811126195693836
+Severe,1,13,FPSO-inspired,0.028811126195693836
+Severe,1,14,FPSO-inspired,0.0
+Severe,1,15,FPSO-inspired,0.0
+Severe,1,16,FPSO-inspired,0.028811126195693836
+Severe,1,17,FPSO-inspired,0.0
+Severe,1,18,FPSO-inspired,0.0
+Severe,1,19,FPSO-inspired,0.028811126195693836
+Severe,1,20,FPSO-inspired,0.0
+Severe,1,21,FPSO-inspired,0.0
+Severe,1,22,FPSO-inspired,0.0
+Severe,1,23,FPSO-inspired,0.0
+Severe,1,24,FPSO-inspired,0.0
+Severe,1,25,FPSO-inspired,0.0
+Severe,1,26,FPSO-inspired,0.0
+Severe,1,27,FPSO-inspired,0.0
+Severe,1,28,FPSO-inspired,0.028811126195693836
+Severe,1,29,FPSO-inspired,0.0
+Severe,1,0,PSO,0.09400207498371696
+Severe,1,1,PSO,0.028811126195693836
+Severe,1,2,PSO,0.0
+Severe,1,3,PSO,0.0
+Severe,1,4,PSO,0.12281320117944841
+Severe,1,5,PSO,0.0
+Severe,1,6,PSO,0.0
+Severe,1,7,PSO,0.09400207498371696
+Severe,1,8,PSO,0.0
+Severe,1,9,PSO,0.0
+Severe,1,10,PSO,0.028811126195693836
+Severe,1,11,PSO,0.17938514022040106
+Severe,1,12,PSO,0.0
+Severe,1,13,PSO,0.0
+Severe,1,14,PSO,0.11013649346641863
+Severe,1,15,PSO,0.12281320117944841
+Severe,1,16,PSO,0.0
+Severe,1,17,PSO,0.09400207498371696
+Severe,1,18,PSO,0.0
+Severe,1,19,PSO,0.0
+Severe,1,20,PSO,0.028811126195693836
+Severe,1,21,PSO,0.0
+Severe,1,22,PSO,0.17938514022040106
+Severe,1,23,PSO,0.0
+Severe,1,24,PSO,0.028811126195693836
+Severe,1,25,PSO,0.09400207498371696
+Severe,1,26,PSO,0.024753428229715702
+Severe,1,27,PSO,0.17938514022040106
+Severe,1,28,PSO,0.11013649346641863
+Severe,1,29,PSO,0.0
+Severe,1,0,GWO,0.27450841480393184
+Severe,1,1,GWO,0.028811126195693836
+Severe,1,2,GWO,0.0
+Severe,1,3,GWO,0.0
+Severe,1,4,GWO,0.11013649346641863
+Severe,1,5,GWO,0.11013649346641863
+Severe,1,6,GWO,0.1805063398201961
+Severe,1,7,GWO,0.028811126195693836
+Severe,1,8,GWO,0.09767116242449132
+Severe,1,9,GWO,0.173162113396887
+Severe,1,10,GWO,0.0
+Severe,1,11,GWO,0.021918753027622116
+Severe,1,12,GWO,0.028811126195693836
+Severe,1,13,GWO,0.0
+Severe,1,14,GWO,0.11013649346641863
+Severe,1,15,GWO,0.024753428229715702
+Severe,1,16,GWO,0.0
+Severe,1,17,GWO,0.028811126195693836
+Severe,1,18,GWO,0.0
+Severe,1,19,GWO,0.20481887589092276
+Severe,1,20,GWO,0.028811126195693836
+Severe,1,21,GWO,0.13542532237021992
+Severe,1,22,GWO,0.028811126195693836
+Severe,1,23,GWO,0.0
+Severe,1,24,GWO,0.0
+Severe,1,25,GWO,0.0
+Severe,1,26,GWO,0.0
+Severe,1,27,GWO,0.028811126195693836
+Severe,1,28,GWO,0.15424310146546277
+Severe,1,29,GWO,0.0
+Severe,1,0,DE,0.0
+Severe,1,1,DE,0.0
+Severe,1,2,DE,0.0
+Severe,1,3,DE,0.0
+Severe,1,4,DE,0.0
+Severe,1,5,DE,0.021918753027622116
+Severe,1,6,DE,0.0
+Severe,1,7,DE,0.0
+Severe,1,8,DE,0.0
+Severe,1,9,DE,0.024753428229715702
+Severe,1,10,DE,0.0
+Severe,1,11,DE,0.021918753027622116
+Severe,1,12,DE,0.05072987922335358
+Severe,1,13,DE,0.0
+Severe,1,14,DE,0.06797591100124839
+Severe,1,15,DE,0.0
+Severe,1,16,DE,0.0
+Severe,1,17,DE,0.021918753027622116
+Severe,1,18,DE,0.0
+Severe,1,19,DE,0.0
+Severe,1,20,DE,0.028811126195693836
+Severe,1,21,DE,0.021918753027622116
+Severe,1,22,DE,0.05072987922335358
+Severe,1,23,DE,0.053564554425447164
+Severe,1,24,DE,0.0
+Severe,1,25,DE,0.03916478480551693
+Severe,1,26,DE,0.0
+Severe,1,27,DE,0.0
+Severe,1,28,DE,0.0
+Severe,1,29,DE,0.024753428229715702
+Severe,2,0,ILS-adapted,0.0
+Severe,2,1,ILS-adapted,0.11092936705838978
+Severe,2,2,ILS-adapted,0.0
+Severe,2,3,ILS-adapted,0.3521621314255063
+Severe,2,4,ILS-adapted,0.0
+Severe,2,5,ILS-adapted,0.0
+Severe,2,6,ILS-adapted,0.0
+Severe,2,7,ILS-adapted,0.11092936705838978
+Severe,2,8,ILS-adapted,0.0
+Severe,2,9,ILS-adapted,0.0
+Severe,2,10,ILS-adapted,0.0
+Severe,2,11,ILS-adapted,0.0
+Severe,2,12,ILS-adapted,0.1515107013802017
+Severe,2,13,ILS-adapted,0.0
+Severe,2,14,ILS-adapted,0.0
+Severe,2,15,ILS-adapted,0.0
+Severe,2,16,ILS-adapted,0.0
+Severe,2,17,ILS-adapted,0.1515107013802017
+Severe,2,18,ILS-adapted,0.1515107013802017
+Severe,2,19,ILS-adapted,0.0
+Severe,2,20,ILS-adapted,0.0
+Severe,2,21,ILS-adapted,0.0
+Severe,2,22,ILS-adapted,0.36395683859252964
+Severe,2,23,ILS-adapted,0.11092936705838978
+Severe,2,24,ILS-adapted,0.0
+Severe,2,25,ILS-adapted,0.0
+Severe,2,26,ILS-adapted,0.0
+Severe,2,27,ILS-adapted,0.0
+Severe,2,28,ILS-adapted,0.16383261817743966
+Severe,2,29,ILS-adapted,0.0
+Severe,2,0,FPSO-inspired,0.0
+Severe,2,1,FPSO-inspired,0.0
+Severe,2,2,FPSO-inspired,0.0
+Severe,2,3,FPSO-inspired,0.4573207281939806
+Severe,2,4,FPSO-inspired,0.0
+Severe,2,5,FPSO-inspired,0.36395683859252964
+Severe,2,6,FPSO-inspired,0.0
+Severe,2,7,FPSO-inspired,0.3521621314255063
+Severe,2,8,FPSO-inspired,0.0
+Severe,2,9,FPSO-inspired,0.11092936705838978
+Severe,2,10,FPSO-inspired,0.3593550484603818
+Severe,2,11,FPSO-inspired,0.3593550484603818
+Severe,2,12,FPSO-inspired,0.36395683859252964
+Severe,2,13,FPSO-inspired,0.0
+Severe,2,14,FPSO-inspired,0.3521621314255063
+Severe,2,15,FPSO-inspired,0.36395683859252964
+Severe,2,16,FPSO-inspired,0.36395683859252964
+Severe,2,17,FPSO-inspired,0.11092936705838978
+Severe,2,18,FPSO-inspired,0.3146544728622577
+Severe,2,19,FPSO-inspired,0.16383261817743966
+Severe,2,20,FPSO-inspired,0.4573207281939806
+Severe,2,21,FPSO-inspired,0.0
+Severe,2,22,FPSO-inspired,0.36395683859252964
+Severe,2,23,FPSO-inspired,0.3593550484603818
+Severe,2,24,FPSO-inspired,0.0
+Severe,2,25,FPSO-inspired,0.0
+Severe,2,26,FPSO-inspired,0.4573207281939806
+Severe,2,27,FPSO-inspired,0.0
+Severe,2,28,FPSO-inspired,0.11092936705838978
+Severe,2,29,FPSO-inspired,0.36395683859252964
+Severe,2,0,PSO,0.11092936705838978
+Severe,2,1,PSO,0.46451364522885613
+Severe,2,2,PSO,0.0
+Severe,2,3,PSO,0.11092936705838978
+Severe,2,4,PSO,0.0
+Severe,2,5,PSO,0.11092936705838978
+Severe,2,6,PSO,0.11092936705838978
+Severe,2,7,PSO,0.0
+Severe,2,8,PSO,0.0
+Severe,2,9,PSO,0.3521621314255063
+Severe,2,10,PSO,0.0
+Severe,2,11,PSO,0.0
+Severe,2,12,PSO,0.36395683859252964
+Severe,2,13,PSO,0.0
+Severe,2,14,PSO,0.0
+Severe,2,15,PSO,0.0
+Severe,2,16,PSO,0.3146544728622577
+Severe,2,17,PSO,0.11092936705838978
+Severe,2,18,PSO,0.0
+Severe,2,19,PSO,0.0
+Severe,2,20,PSO,0.0
+Severe,2,21,PSO,0.0
+Severe,2,22,PSO,0.0
+Severe,2,23,PSO,0.0
+Severe,2,24,PSO,0.11092936705838978
+Severe,2,25,PSO,0.3593550484603818
+Severe,2,26,PSO,0.37114975562740515
+Severe,2,27,PSO,0.0
+Severe,2,28,PSO,0.36395683859252964
+Severe,2,29,PSO,0.11092936705838978
+Severe,2,0,GWO,0.0
+Severe,2,1,GWO,0.4573207281939806
+Severe,2,2,GWO,0.0
+Severe,2,3,GWO,0.0
+Severe,2,4,GWO,0.11092936705838978
+Severe,2,5,GWO,0.4573207281939806
+Severe,2,6,GWO,0.0
+Severe,2,7,GWO,0.0
+Severe,2,8,GWO,0.4573207281939806
+Severe,2,9,GWO,0.3593550484603818
+Severe,2,10,GWO,0.4573207281939806
+Severe,2,11,GWO,0.46451364522885613
+Severe,2,12,GWO,0.0
+Severe,2,13,GWO,0.11092936705838978
+Severe,2,14,GWO,0.36395683859252964
+Severe,2,15,GWO,0.0
+Severe,2,16,GWO,0.0
+Severe,2,17,GWO,0.0
+Severe,2,18,GWO,0.4573207281939806
+Severe,2,19,GWO,0.37765782294132466
+Severe,2,20,GWO,0.3211625401761772
+Severe,2,21,GWO,0.0
+Severe,2,22,GWO,0.0
+Severe,2,23,GWO,0.0
+Severe,2,24,GWO,0.4573207281939806
+Severe,2,25,GWO,0.11092936705838978
+Severe,2,26,GWO,0.36395683859252964
+Severe,2,27,GWO,0.4573207281939806
+Severe,2,28,GWO,0.0
+Severe,2,29,GWO,0.4573207281939806
+Severe,2,0,DE,0.0
+Severe,2,1,DE,0.11092936705838978
+Severe,2,2,DE,0.0
+Severe,2,3,DE,0.0
+Severe,2,4,DE,0.0
+Severe,2,5,DE,0.1515107013802017
+Severe,2,6,DE,0.11092936705838978
+Severe,2,7,DE,0.0
+Severe,2,8,DE,0.0
+Severe,2,9,DE,0.0
+Severe,2,10,DE,0.0
+Severe,2,11,DE,0.0
+Severe,2,12,DE,0.11092936705838978
+Severe,2,13,DE,0.0
+Severe,2,14,DE,0.0
+Severe,2,15,DE,0.11092936705838978
+Severe,2,16,DE,0.0
+Severe,2,17,DE,0.0
+Severe,2,18,DE,0.0
+Severe,2,19,DE,0.0
+Severe,2,20,DE,0.11092936705838978
+Severe,2,21,DE,0.0
+Severe,2,22,DE,0.0
+Severe,2,23,DE,0.11092936705838978
+Severe,2,24,DE,0.0
+Severe,2,25,DE,0.0
+Severe,2,26,DE,0.0
+Severe,2,27,DE,0.0
+Severe,2,28,DE,0.0
+Severe,2,29,DE,0.0
+Severe,3,0,ILS-adapted,0.11931403580334703
+Severe,3,1,ILS-adapted,0.0
+Severe,3,2,ILS-adapted,0.0
+Severe,3,3,ILS-adapted,0.0
+Severe,3,4,ILS-adapted,0.05221121650839865
+Severe,3,5,ILS-adapted,0.0
+Severe,3,6,ILS-adapted,0.05221121650839865
+Severe,3,7,ILS-adapted,0.0
+Severe,3,8,ILS-adapted,0.0
+Severe,3,9,ILS-adapted,0.0
+Severe,3,10,ILS-adapted,0.11931403580334703
+Severe,3,11,ILS-adapted,0.0
+Severe,3,12,ILS-adapted,0.0
+Severe,3,13,ILS-adapted,0.0
+Severe,3,14,ILS-adapted,0.22600827111430868
+Severe,3,15,ILS-adapted,0.0
+Severe,3,16,ILS-adapted,0.0
+Severe,3,17,ILS-adapted,0.05221121650839865
+Severe,3,18,ILS-adapted,0.0
+Severe,3,19,ILS-adapted,0.0
+Severe,3,20,ILS-adapted,0.0
+Severe,3,21,ILS-adapted,0.0
+Severe,3,22,ILS-adapted,0.0
+Severe,3,23,ILS-adapted,0.0
+Severe,3,24,ILS-adapted,0.0
+Severe,3,25,ILS-adapted,0.0
+Severe,3,26,ILS-adapted,0.0
+Severe,3,27,ILS-adapted,0.0
+Severe,3,28,ILS-adapted,0.0
+Severe,3,29,ILS-adapted,0.0
+Severe,3,0,FPSO-inspired,0.0
+Severe,3,1,FPSO-inspired,0.11931403580334703
+Severe,3,2,FPSO-inspired,0.0
+Severe,3,3,FPSO-inspired,0.0
+Severe,3,4,FPSO-inspired,0.0
+Severe,3,5,FPSO-inspired,0.0
+Severe,3,6,FPSO-inspired,0.05221121650839865
+Severe,3,7,FPSO-inspired,0.05221121650839865
+Severe,3,8,FPSO-inspired,0.0
+Severe,3,9,FPSO-inspired,0.05221121650839865
+Severe,3,10,FPSO-inspired,0.0
+Severe,3,11,FPSO-inspired,0.0
+Severe,3,12,FPSO-inspired,0.11931403580334703
+Severe,3,13,FPSO-inspired,0.11931403580334703
+Severe,3,14,FPSO-inspired,0.05221121650839865
+Severe,3,15,FPSO-inspired,0.05221121650839865
+Severe,3,16,FPSO-inspired,0.0
+Severe,3,17,FPSO-inspired,0.0
+Severe,3,18,FPSO-inspired,0.05221121650839865
+Severe,3,19,FPSO-inspired,0.0
+Severe,3,20,FPSO-inspired,0.0
+Severe,3,21,FPSO-inspired,0.11931403580334703
+Severe,3,22,FPSO-inspired,0.17152525231177876
+Severe,3,23,FPSO-inspired,0.17152525231177876
+Severe,3,24,FPSO-inspired,0.0
+Severe,3,25,FPSO-inspired,0.11931403580334703
+Severe,3,26,FPSO-inspired,0.0
+Severe,3,27,FPSO-inspired,0.11931403580334703
+Severe,3,28,FPSO-inspired,0.0
+Severe,3,29,FPSO-inspired,0.0
+Severe,3,0,PSO,0.05221121650839865
+Severe,3,1,PSO,0.5887996978818644
+Severe,3,2,PSO,0.0
+Severe,3,3,PSO,0.0
+Severe,3,4,PSO,0.11931403580334703
+Severe,3,5,PSO,0.11931403580334703
+Severe,3,6,PSO,0.0
+Severe,3,7,PSO,0.0
+Severe,3,8,PSO,0.05221121650839865
+Severe,3,9,PSO,0.0
+Severe,3,10,PSO,0.0
+Severe,3,11,PSO,0.0
+Severe,3,12,PSO,0.0
+Severe,3,13,PSO,0.05221121650839865
+Severe,3,14,PSO,0.0
+Severe,3,15,PSO,0.0
+Severe,3,16,PSO,0.0
+Severe,3,17,PSO,0.0
+Severe,3,18,PSO,0.8275217888182269
+Severe,3,19,PSO,0.0
+Severe,3,20,PSO,0.0
+Severe,3,21,PSO,0.0
+Severe,3,22,PSO,0.0
+Severe,3,23,PSO,0.0
+Severe,3,24,PSO,0.0
+Severe,3,25,PSO,0.0
+Severe,3,26,PSO,0.8275217888182269
+Severe,3,27,PSO,0.0
+Severe,3,28,PSO,0.11931403580334703
+Severe,3,29,PSO,0.5887996978818644
+Severe,3,0,GWO,0.0
+Severe,3,1,GWO,0.0
+Severe,3,2,GWO,0.0
+Severe,3,3,GWO,0.0
+Severe,3,4,GWO,0.0
+Severe,3,5,GWO,0.0
+Severe,3,6,GWO,0.05221121650839865
+Severe,3,7,GWO,0.05221121650839865
+Severe,3,8,GWO,0.05221121650839865
+Severe,3,9,GWO,0.0
+Severe,3,10,GWO,0.05221121650839865
+Severe,3,11,GWO,0.05221121650839865
+Severe,3,12,GWO,0.05221121650839865
+Severe,3,13,GWO,0.05221121650839865
+Severe,3,14,GWO,0.0
+Severe,3,15,GWO,0.0
+Severe,3,16,GWO,0.0
+Severe,3,17,GWO,0.0
+Severe,3,18,GWO,0.0
+Severe,3,19,GWO,0.0
+Severe,3,20,GWO,0.0
+Severe,3,21,GWO,0.05221121650839865
+Severe,3,22,GWO,0.0
+Severe,3,23,GWO,0.0
+Severe,3,24,GWO,0.0
+Severe,3,25,GWO,0.5411985102055669
+Severe,3,26,GWO,0.05221121650839865
+Severe,3,27,GWO,0.05221121650839865
+Severe,3,28,GWO,0.05221121650839865
+Severe,3,29,GWO,0.05221121650839865
+Severe,3,0,DE,0.0
+Severe,3,1,DE,0.0
+Severe,3,2,DE,0.0
+Severe,3,3,DE,0.0
+Severe,3,4,DE,0.0
+Severe,3,5,DE,0.0
+Severe,3,6,DE,0.0
+Severe,3,7,DE,0.0
+Severe,3,8,DE,0.0
+Severe,3,9,DE,0.05221121650839865
+Severe,3,10,DE,0.0
+Severe,3,11,DE,0.0
+Severe,3,12,DE,0.11931403580334703
+Severe,3,13,DE,0.0
+Severe,3,14,DE,0.0
+Severe,3,15,DE,0.0
+Severe,3,16,DE,0.0
+Severe,3,17,DE,0.0
+Severe,3,18,DE,0.0
+Severe,3,19,DE,0.0
+Severe,3,20,DE,0.0
+Severe,3,21,DE,0.0
+Severe,3,22,DE,0.0
+Severe,3,23,DE,0.0
+Severe,3,24,DE,0.05221121650839865
+Severe,3,25,DE,0.0
+Severe,3,26,DE,0.0
+Severe,3,27,DE,0.0
+Severe,3,28,DE,0.0
+Severe,3,29,DE,0.0
+Severe,4,0,ILS-adapted,0.0
+Severe,4,1,ILS-adapted,0.03670116125663832
+Severe,4,2,ILS-adapted,0.0
+Severe,4,3,ILS-adapted,0.04184026132535796
+Severe,4,4,ILS-adapted,0.0
+Severe,4,5,ILS-adapted,0.0
+Severe,4,6,ILS-adapted,0.04184026132535796
+Severe,4,7,ILS-adapted,0.04184026132535796
+Severe,4,8,ILS-adapted,0.0
+Severe,4,9,ILS-adapted,0.04184026132535796
+Severe,4,10,ILS-adapted,0.0
+Severe,4,11,ILS-adapted,0.0
+Severe,4,12,ILS-adapted,0.0
+Severe,4,13,ILS-adapted,0.0
+Severe,4,14,ILS-adapted,0.0
+Severe,4,15,ILS-adapted,0.0
+Severe,4,16,ILS-adapted,0.0
+Severe,4,17,ILS-adapted,0.0
+Severe,4,18,ILS-adapted,0.0
+Severe,4,19,ILS-adapted,0.04184026132535796
+Severe,4,20,ILS-adapted,0.06018141668031677
+Severe,4,21,ILS-adapted,0.0
+Severe,4,22,ILS-adapted,0.0
+Severe,4,23,ILS-adapted,0.0
+Severe,4,24,ILS-adapted,0.0
+Severe,4,25,ILS-adapted,0.04184026132535796
+Severe,4,26,ILS-adapted,0.0
+Severe,4,27,ILS-adapted,0.0
+Severe,4,28,ILS-adapted,0.0
+Severe,4,29,ILS-adapted,0.03670116125663832
+Severe,4,0,FPSO-inspired,0.03670116125663832
+Severe,4,1,FPSO-inspired,0.0
+Severe,4,2,FPSO-inspired,0.03670116125663832
+Severe,4,3,FPSO-inspired,0.03670116125663832
+Severe,4,4,FPSO-inspired,0.03670116125663832
+Severe,4,5,FPSO-inspired,0.0
+Severe,4,6,FPSO-inspired,0.0
+Severe,4,7,FPSO-inspired,0.0
+Severe,4,8,FPSO-inspired,0.03670116125663832
+Severe,4,9,FPSO-inspired,0.0
+Severe,4,10,FPSO-inspired,0.03670116125663832
+Severe,4,11,FPSO-inspired,0.0
+Severe,4,12,FPSO-inspired,0.0
+Severe,4,13,FPSO-inspired,0.0
+Severe,4,14,FPSO-inspired,0.0
+Severe,4,15,FPSO-inspired,0.0
+Severe,4,16,FPSO-inspired,0.0
+Severe,4,17,FPSO-inspired,0.03670116125663832
+Severe,4,18,FPSO-inspired,0.0
+Severe,4,19,FPSO-inspired,0.0
+Severe,4,20,FPSO-inspired,0.03670116125663832
+Severe,4,21,FPSO-inspired,0.0
+Severe,4,22,FPSO-inspired,0.0674863127327647
+Severe,4,23,FPSO-inspired,0.0
+Severe,4,24,FPSO-inspired,0.03670116125663832
+Severe,4,25,FPSO-inspired,0.0
+Severe,4,26,FPSO-inspired,0.0
+Severe,4,27,FPSO-inspired,0.0
+Severe,4,28,FPSO-inspired,0.0
+Severe,4,29,FPSO-inspired,0.0
+Severe,4,0,PSO,0.05987490497697502
+Severe,4,1,PSO,0.0
+Severe,4,2,PSO,0.5480882556323363
+Severe,4,3,PSO,0.0
+Severe,4,4,PSO,0.0
+Severe,4,5,PSO,0.0
+Severe,4,6,PSO,0.0
+Severe,4,7,PSO,0.0
+Severe,4,8,PSO,0.0
+Severe,4,9,PSO,0.0
+Severe,4,10,PSO,0.0
+Severe,4,11,PSO,0.0
+Severe,4,12,PSO,0.12262841609177828
+Severe,4,13,PSO,0.0
+Severe,4,14,PSO,0.0
+Severe,4,15,PSO,0.03670116125663832
+Severe,4,16,PSO,0.0
+Severe,4,17,PSO,0.0
+Severe,4,18,PSO,0.0
+Severe,4,19,PSO,0.0
+Severe,4,20,PSO,0.0
+Severe,4,21,PSO,0.0
+Severe,4,22,PSO,0.0
+Severe,4,23,PSO,0.0
+Severe,4,24,PSO,0.0
+Severe,4,25,PSO,0.0
+Severe,4,26,PSO,0.03670116125663832
+Severe,4,27,PSO,0.03670116125663832
+Severe,4,28,PSO,0.03670116125663832
+Severe,4,29,PSO,0.0
+Severe,4,0,GWO,0.03670116125663832
+Severe,4,1,GWO,0.03670116125663832
+Severe,4,2,GWO,0.03670116125663832
+Severe,4,3,GWO,0.03670116125663832
+Severe,4,4,GWO,0.0
+Severe,4,5,GWO,0.0
+Severe,4,6,GWO,0.03670116125663832
+Severe,4,7,GWO,0.03670116125663832
+Severe,4,8,GWO,0.0674863127327647
+Severe,4,9,GWO,0.03670116125663832
+Severe,4,10,GWO,0.05987490497697502
+Severe,4,11,GWO,0.0
+Severe,4,12,GWO,0.03670116125663832
+Severe,4,13,GWO,0.12262841609177828
+Severe,4,14,GWO,0.12262841609177828
+Severe,4,15,GWO,0.0
+Severe,4,16,GWO,0.03670116125663832
+Severe,4,17,GWO,0.03670116125663832
+Severe,4,18,GWO,0.12262841609177828
+Severe,4,19,GWO,0.03670116125663832
+Severe,4,20,GWO,0.03670116125663832
+Severe,4,21,GWO,0.03670116125663832
+Severe,4,22,GWO,0.0
+Severe,4,23,GWO,0.0
+Severe,4,24,GWO,0.0
+Severe,4,25,GWO,0.03670116125663832
+Severe,4,26,GWO,0.03670116125663832
+Severe,4,27,GWO,0.0
+Severe,4,28,GWO,0.12262841609177828
+Severe,4,29,GWO,0.03670116125663832
+Severe,4,0,DE,0.0
+Severe,4,1,DE,0.01637381973470427
+Severe,4,2,DE,0.07655523641500488
+Severe,4,3,DE,0.04184026132535796
+Severe,4,4,DE,0.08726123718345459
+Severe,4,5,DE,0.03670116125663832
+Severe,4,6,DE,0.09688257793692275
+Severe,4,7,DE,0.07854142258196394
+Severe,4,8,DE,0.0
+Severe,4,9,DE,0.0674863127327647
+Severe,4,10,DE,0.04184026132535796
+Severe,4,11,DE,0.03670116125663832
+Severe,4,12,DE,0.01637381973470427
+Severe,4,13,DE,0.05821408106004606
+Severe,4,14,DE,0.0674863127327647
+Severe,4,15,DE,0.01637381973470427
+Severe,4,16,DE,0.0
+Severe,4,17,DE,0.04184026132535796
+Severe,4,18,DE,0.03670116125663832
+Severe,4,19,DE,0.0
+Severe,4,20,DE,0.0674863127327647
+Severe,4,21,DE,0.0
+Severe,4,22,DE,0.01637381973470427
+Severe,4,23,DE,0.0
+Severe,4,24,DE,0.0838601324674528
+Severe,4,25,DE,0.01637381973470427
+Severe,4,26,DE,0.0
+Severe,4,27,DE,0.01637381973470427
+Severe,4,28,DE,0.01637381973470427
+Severe,4,29,DE,0.07624872471166312
+Extreme,0,0,ILS-adapted,0.0
+Extreme,0,1,ILS-adapted,0.0018137040569766339
+Extreme,0,2,ILS-adapted,0.03189104732012201
+Extreme,0,3,ILS-adapted,0.0010015817167708546
+Extreme,0,4,ILS-adapted,0.0
+Extreme,0,5,ILS-adapted,0.0010015817167708546
+Extreme,0,6,ILS-adapted,0.0
+Extreme,0,7,ILS-adapted,0.08625340973848486
+Extreme,0,8,ILS-adapted,0.06123999319724187
+Extreme,0,9,ILS-adapted,0.03189104732012201
+Extreme,0,10,ILS-adapted,0.0
+Extreme,0,11,ILS-adapted,0.0
+Extreme,0,12,ILS-adapted,0.03189104732012201
+Extreme,0,13,ILS-adapted,0.0
+Extreme,0,14,ILS-adapted,0.0
+Extreme,0,15,ILS-adapted,0.0
+Extreme,0,16,ILS-adapted,0.0
+Extreme,0,17,ILS-adapted,0.0
+Extreme,0,18,ILS-adapted,0.0010015817167708546
+Extreme,0,19,ILS-adapted,0.0
+Extreme,0,20,ILS-adapted,0.0
+Extreme,0,21,ILS-adapted,0.0
+Extreme,0,22,ILS-adapted,0.0
+Extreme,0,23,ILS-adapted,0.0
+Extreme,0,24,ILS-adapted,0.0
+Extreme,0,25,ILS-adapted,0.0010015817167708546
+Extreme,0,26,ILS-adapted,0.0
+Extreme,0,27,ILS-adapted,0.06519098077926509
+Extreme,0,28,ILS-adapted,0.0
+Extreme,0,29,ILS-adapted,0.0
+Extreme,0,0,FPSO-inspired,0.0
+Extreme,0,1,FPSO-inspired,0.0018137040569766339
+Extreme,0,2,FPSO-inspired,0.0010015817167708546
+Extreme,0,3,FPSO-inspired,0.0
+Extreme,0,4,FPSO-inspired,0.0
+Extreme,0,5,FPSO-inspired,0.08576796525556864
+Extreme,0,6,FPSO-inspired,0.0
+Extreme,0,7,FPSO-inspired,0.0
+Extreme,0,8,FPSO-inspired,0.0
+Extreme,0,9,FPSO-inspired,0.0
+Extreme,0,10,FPSO-inspired,0.0
+Extreme,0,11,FPSO-inspired,0.0
+Extreme,0,12,FPSO-inspired,0.0
+Extreme,0,13,FPSO-inspired,0.0
+Extreme,0,14,FPSO-inspired,0.08576796525556864
+Extreme,0,15,FPSO-inspired,0.0
+Extreme,0,16,FPSO-inspired,0.0
+Extreme,0,17,FPSO-inspired,0.0
+Extreme,0,18,FPSO-inspired,0.06123999319724187
+Extreme,0,19,FPSO-inspired,0.0010015817167708546
+Extreme,0,20,FPSO-inspired,0.0
+Extreme,0,21,FPSO-inspired,0.0
+Extreme,0,22,FPSO-inspired,0.0
+Extreme,0,23,FPSO-inspired,0.0010015817167708546
+Extreme,0,24,FPSO-inspired,0.0818169776735454
+Extreme,0,25,FPSO-inspired,0.0
+Extreme,0,26,FPSO-inspired,0.0010015817167708546
+Extreme,0,27,FPSO-inspired,0.0
+Extreme,0,28,FPSO-inspired,0.0010015817167708546
+Extreme,0,29,FPSO-inspired,0.0
+Extreme,0,0,PSO,0.0818169776735454
+Extreme,0,1,PSO,0.0
+Extreme,0,2,PSO,0.0
+Extreme,0,3,PSO,0.0
+Extreme,0,4,PSO,0.0818169776735454
+Extreme,0,5,PSO,0.0
+Extreme,0,6,PSO,0.0
+Extreme,0,7,PSO,0.0
+Extreme,0,8,PSO,0.0010015817167708546
+Extreme,0,9,PSO,0.0010015817167708546
+Extreme,0,10,PSO,0.0
+Extreme,0,11,PSO,0.0
+Extreme,0,12,PSO,0.0818169776735454
+Extreme,0,13,PSO,0.0
+Extreme,0,14,PSO,0.0010015817167708546
+Extreme,0,15,PSO,0.0
+Extreme,0,16,PSO,0.06519098077926509
+Extreme,0,17,PSO,0.0
+Extreme,0,18,PSO,0.0
+Extreme,0,19,PSO,0.0
+Extreme,0,20,PSO,0.0
+Extreme,0,21,PSO,0.0018137040569766339
+Extreme,0,22,PSO,0.0
+Extreme,0,23,PSO,0.0
+Extreme,0,24,PSO,0.0
+Extreme,0,25,PSO,0.0
+Extreme,0,26,PSO,0.0
+Extreme,0,27,PSO,0.06519098077926509
+Extreme,0,28,PSO,0.0
+Extreme,0,29,PSO,0.06519098077926509
+Extreme,0,0,GWO,0.08576796525556864
+Extreme,0,1,GWO,0.0
+Extreme,0,2,GWO,0.028410369808041888
+Extreme,0,3,GWO,0.05841025693498049
+Extreme,0,4,GWO,0.0
+Extreme,0,5,GWO,0.0010015817167708546
+Extreme,0,6,GWO,0.0
+Extreme,0,7,GWO,0.0
+Extreme,0,8,GWO,0.08576796525556864
+Extreme,0,9,GWO,0.0301255135400307
+Extreme,0,10,GWO,0.0256315351239473
+Extreme,0,11,GWO,0.0018137040569766339
+Extreme,0,12,GWO,0.024629953407133674
+Extreme,0,13,GWO,0.0
+Extreme,0,14,GWO,0.0028152857737902613
+Extreme,0,15,GWO,0.04164264373605718
+Extreme,0,16,GWO,0.06519098077926509
+Extreme,0,17,GWO,0.06519098077926509
+Extreme,0,18,GWO,0.0
+Extreme,0,19,GWO,0.0018137040569766339
+Extreme,0,20,GWO,0.0
+Extreme,0,21,GWO,0.05841025693498049
+Extreme,0,22,GWO,0.06519098077926509
+Extreme,0,23,GWO,0.06519098077926509
+Extreme,0,24,GWO,0.0010015817167708546
+Extreme,0,25,GWO,0.03009844745192642
+Extreme,0,26,GWO,0.0
+Extreme,0,27,GWO,0.0818169776735454
+Extreme,0,28,GWO,0.0
+Extreme,0,29,GWO,0.06619256249605733
+Extreme,0,0,DE,0.0
+Extreme,0,1,DE,0.10593079384684584
+Extreme,0,2,DE,0.03306674151260747
+Extreme,0,3,DE,0.0
+Extreme,0,4,DE,0.0037804164008654407
+Extreme,0,5,DE,0.0018137040569766339
+Extreme,0,6,DE,0.0
+Extreme,0,7,DE,0.0256315351239473
+Extreme,0,8,DE,0.0010015817167708546
+Extreme,0,9,DE,0.08338619198575384
+Extreme,0,10,DE,0.0
+Extreme,0,11,DE,0.0
+Extreme,0,12,DE,0.0
+Extreme,0,13,DE,0.03112709525684433
+Extreme,0,14,DE,0.06123999319724187
+Extreme,0,15,DE,0.004781998117657682
+Extreme,0,16,DE,0.06519098077926509
+Extreme,0,17,DE,0.0018137040569766339
+Extreme,0,18,DE,0.0037804164008654407
+Extreme,0,19,DE,0.04345634779307659
+Extreme,0,20,DE,0.0
+Extreme,0,21,DE,0.0010015817167708546
+Extreme,0,22,DE,0.0010015817167708546
+Extreme,0,23,DE,0.0
+Extreme,0,24,DE,0.0
+Extreme,0,25,DE,0.0
+Extreme,0,26,DE,0.0
+Extreme,0,27,DE,0.0037804164008654407
+Extreme,0,28,DE,0.0
+Extreme,0,29,DE,0.06123999319724187
+Extreme,1,0,ILS-adapted,0.006355948923974449
+Extreme,1,1,ILS-adapted,0.0
+Extreme,1,2,ILS-adapted,0.0
+Extreme,1,3,ILS-adapted,0.002863612574878443
+Extreme,1,4,ILS-adapted,0.004867865801103667
+Extreme,1,5,ILS-adapted,0.0
+Extreme,1,6,ILS-adapted,0.0
+Extreme,1,7,ILS-adapted,0.0
+Extreme,1,8,ILS-adapted,0.0
+Extreme,1,9,ILS-adapted,0.002863612574878443
+Extreme,1,10,ILS-adapted,0.002863612574878443
+Extreme,1,11,ILS-adapted,0.00600942444149329
+Extreme,1,12,ILS-adapted,0.0
+Extreme,1,13,ILS-adapted,0.00600942444149329
+Extreme,1,14,ILS-adapted,0.0
+Extreme,1,15,ILS-adapted,0.0
+Extreme,1,16,ILS-adapted,0.04523447028857786
+Extreme,1,17,ILS-adapted,0.00600942444149329
+Extreme,1,18,ILS-adapted,0.004867865801103667
+Extreme,1,19,ILS-adapted,0.002863612574878443
+Extreme,1,20,ILS-adapted,0.0
+Extreme,1,21,ILS-adapted,0.008873037016406862
+Extreme,1,22,ILS-adapted,0.00912184998738444
+Extreme,1,23,ILS-adapted,0.0
+Extreme,1,24,ILS-adapted,0.006355948923974449
+Extreme,1,25,ILS-adapted,0.006355948923974449
+Extreme,1,26,ILS-adapted,0.002863612574878443
+Extreme,1,27,ILS-adapted,0.0
+Extreme,1,28,ILS-adapted,0.006355948923974449
+Extreme,1,29,ILS-adapted,0.00600942444149329
+Extreme,1,0,FPSO-inspired,0.03299229145327983
+Extreme,1,1,FPSO-inspired,0.0
+Extreme,1,2,FPSO-inspired,0.006355948923974449
+Extreme,1,3,FPSO-inspired,0.03299229145327983
+Extreme,1,4,FPSO-inspired,0.0
+Extreme,1,5,FPSO-inspired,0.002863612574878443
+Extreme,1,6,FPSO-inspired,0.0
+Extreme,1,7,FPSO-inspired,0.0
+Extreme,1,8,FPSO-inspired,0.0
+Extreme,1,9,FPSO-inspired,0.00912184998738444
+Extreme,1,10,FPSO-inspired,0.0
+Extreme,1,11,FPSO-inspired,0.00600942444149329
+Extreme,1,12,FPSO-inspired,0.0
+Extreme,1,13,FPSO-inspired,0.0
+Extreme,1,14,FPSO-inspired,0.0
+Extreme,1,15,FPSO-inspired,0.0
+Extreme,1,16,FPSO-inspired,0.006355948923974449
+Extreme,1,17,FPSO-inspired,0.03299229145327983
+Extreme,1,18,FPSO-inspired,0.0
+Extreme,1,19,FPSO-inspired,0.03299229145327983
+Extreme,1,20,FPSO-inspired,0.0
+Extreme,1,21,FPSO-inspired,0.0
+Extreme,1,22,FPSO-inspired,0.00600942444149329
+Extreme,1,23,FPSO-inspired,0.0
+Extreme,1,24,FPSO-inspired,0.002863612574878443
+Extreme,1,25,FPSO-inspired,0.0
+Extreme,1,26,FPSO-inspired,0.008873037016406862
+Extreme,1,27,FPSO-inspired,0.008873037016406862
+Extreme,1,28,FPSO-inspired,0.0
+Extreme,1,29,FPSO-inspired,0.002863612574878443
+Extreme,1,0,PSO,0.00600942444149329
+Extreme,1,1,PSO,0.0
+Extreme,1,2,PSO,0.03299229145327983
+Extreme,1,3,PSO,0.03299229145327983
+Extreme,1,4,PSO,0.00600942444149329
+Extreme,1,5,PSO,0.00600942444149329
+Extreme,1,6,PSO,0.04211414144068769
+Extreme,1,7,PSO,0.5390347562858633
+Extreme,1,8,PSO,0.0
+Extreme,1,9,PSO,0.002863612574878443
+Extreme,1,10,PSO,0.00600942444149329
+Extreme,1,11,PSO,0.0
+Extreme,1,12,PSO,0.0
+Extreme,1,13,PSO,0.00600942444149329
+Extreme,1,14,PSO,0.0
+Extreme,1,15,PSO,0.002863612574878443
+Extreme,1,16,PSO,0.002863612574878443
+Extreme,1,17,PSO,0.008873037016406862
+Extreme,1,18,PSO,0.00600942444149329
+Extreme,1,19,PSO,0.00600942444149329
+Extreme,1,20,PSO,0.0
+Extreme,1,21,PSO,0.002863612574878443
+Extreme,1,22,PSO,0.002863612574878443
+Extreme,1,23,PSO,0.04211414144068769
+Extreme,1,24,PSO,0.039250528865785825
+Extreme,1,25,PSO,0.0
+Extreme,1,26,PSO,0.00600942444149329
+Extreme,1,27,PSO,0.002863612574878443
+Extreme,1,28,PSO,0.00600942444149329
+Extreme,1,29,PSO,0.0
+Extreme,1,0,GWO,0.039250528865785825
+Extreme,1,1,GWO,0.03299229145327983
+Extreme,1,2,GWO,0.03646592689376807
+Extreme,1,3,GWO,0.00600942444149329
+Extreme,1,4,GWO,0.019999140230039947
+Extreme,1,5,GWO,0.0
+Extreme,1,6,GWO,0.03299229145327983
+Extreme,1,7,GWO,0.00600942444149329
+Extreme,1,8,GWO,0.0
+Extreme,1,9,GWO,0.0
+Extreme,1,10,GWO,0.03299229145327983
+Extreme,1,11,GWO,0.03299229145327983
+Extreme,1,12,GWO,0.03299229145327983
+Extreme,1,13,GWO,0.00912184998738444
+Extreme,1,14,GWO,0.039250528865785825
+Extreme,1,15,GWO,0.039250528865785825
+Extreme,1,16,GWO,0.00600942444149329
+Extreme,1,17,GWO,0.008873037016406862
+Extreme,1,18,GWO,0.002863612574878443
+Extreme,1,19,GWO,0.00600942444149329
+Extreme,1,20,GWO,0.039250528865785825
+Extreme,1,21,GWO,0.03299229145327983
+Extreme,1,22,GWO,0.00600942444149329
+Extreme,1,23,GWO,0.00600942444149329
+Extreme,1,24,GWO,0.0
+Extreme,1,25,GWO,0.00600942444149329
+Extreme,1,26,GWO,0.03299229145327983
+Extreme,1,27,GWO,0.00912184998738444
+Extreme,1,28,GWO,0.008873037016406862
+Extreme,1,29,GWO,0.09043183081461997
+Extreme,1,0,DE,0.004867865801103667
+Extreme,1,1,DE,0.00912184998738444
+Extreme,1,2,DE,0.013989715788523236
+Extreme,1,3,DE,0.013989715788523236
+Extreme,1,4,DE,0.0
+Extreme,1,5,DE,0.0
+Extreme,1,6,DE,0.039953304490644305
+Extreme,1,7,DE,0.002863612574878443
+Extreme,1,8,DE,0.036484627802364125
+Extreme,1,9,DE,0.019999140230039947
+Extreme,1,10,DE,0.004867865801103667
+Extreme,1,11,DE,0.002863612574878443
+Extreme,1,12,DE,0.00912184998738444
+Extreme,1,13,DE,0.006355948923974449
+Extreme,1,14,DE,0.013989715788523236
+Extreme,1,15,DE,0.008873037016406862
+Extreme,1,16,DE,0.004867865801103667
+Extreme,1,17,DE,0.00600942444149329
+Extreme,1,18,DE,0.00912184998738444
+Extreme,1,19,DE,0.00600942444149329
+Extreme,1,20,DE,0.009824625612254625
+Extreme,1,21,DE,0.008873037016406862
+Extreme,1,22,DE,0.0
+Extreme,1,23,DE,0.044118394666901206
+Extreme,1,24,DE,0.01513127442891286
+Extreme,1,25,DE,0.008873037016406862
+Extreme,1,26,DE,0.0
+Extreme,1,27,DE,0.010537743986947418
+Extreme,1,28,DE,0.03646592689376807
+Extreme,1,29,DE,0.06499882378200067
+Extreme,2,0,ILS-adapted,0.0
+Extreme,2,1,ILS-adapted,0.0
+Extreme,2,2,ILS-adapted,0.061169087110129604
+Extreme,2,3,ILS-adapted,0.004433978796097104
+Extreme,2,4,ILS-adapted,0.0
+Extreme,2,5,ILS-adapted,0.0
+Extreme,2,6,ILS-adapted,0.0
+Extreme,2,7,ILS-adapted,0.0
+Extreme,2,8,ILS-adapted,0.0
+Extreme,2,9,ILS-adapted,0.0
+Extreme,2,10,ILS-adapted,0.0
+Extreme,2,11,ILS-adapted,0.0018230353681762993
+Extreme,2,12,ILS-adapted,0.0
+Extreme,2,13,ILS-adapted,0.0
+Extreme,2,14,ILS-adapted,0.0
+Extreme,2,15,ILS-adapted,0.004433978796097104
+Extreme,2,16,ILS-adapted,0.0062570141642604585
+Extreme,2,17,ILS-adapted,0.0
+Extreme,2,18,ILS-adapted,0.0
+Extreme,2,19,ILS-adapted,0.0
+Extreme,2,20,ILS-adapted,0.0
+Extreme,2,21,ILS-adapted,0.004433978796097104
+Extreme,2,22,ILS-adapted,0.0
+Extreme,2,23,ILS-adapted,0.0
+Extreme,2,24,ILS-adapted,0.0062570141642604585
+Extreme,2,25,ILS-adapted,0.004433978796097104
+Extreme,2,26,ILS-adapted,0.004433978796097104
+Extreme,2,27,ILS-adapted,0.0
+Extreme,2,28,ILS-adapted,0.0
+Extreme,2,29,ILS-adapted,0.0
+Extreme,2,0,FPSO-inspired,0.0
+Extreme,2,1,FPSO-inspired,0.0018230353681762993
+Extreme,2,2,FPSO-inspired,0.08693876146648405
+Extreme,2,3,FPSO-inspired,0.08693876146648405
+Extreme,2,4,FPSO-inspired,0.0062570141642604585
+Extreme,2,5,FPSO-inspired,0.0018230353681762993
+Extreme,2,6,FPSO-inspired,0.0018230353681762993
+Extreme,2,7,FPSO-inspired,0.0
+Extreme,2,8,FPSO-inspired,0.004433978796097104
+Extreme,2,9,FPSO-inspired,0.0
+Extreme,2,10,FPSO-inspired,0.061169087110129604
+Extreme,2,11,FPSO-inspired,0.004433978796097104
+Extreme,2,12,FPSO-inspired,0.004433978796097104
+Extreme,2,13,FPSO-inspired,0.0018230353681762993
+Extreme,2,14,FPSO-inspired,0.004433978796097104
+Extreme,2,15,FPSO-inspired,0.0018230353681762993
+Extreme,2,16,FPSO-inspired,0.004433978796097104
+Extreme,2,17,FPSO-inspired,0.08693876146648405
+Extreme,2,18,FPSO-inspired,0.0
+Extreme,2,19,FPSO-inspired,0.0062570141642604585
+Extreme,2,20,FPSO-inspired,0.08693876146648405
+Extreme,2,21,FPSO-inspired,0.1418508344123532
+Extreme,2,22,FPSO-inspired,0.004433978796097104
+Extreme,2,23,FPSO-inspired,0.08693876146648405
+Extreme,2,24,FPSO-inspired,0.08693876146648405
+Extreme,2,25,FPSO-inspired,0.0062570141642604585
+Extreme,2,26,FPSO-inspired,0.004433978796097104
+Extreme,2,27,FPSO-inspired,0.0062570141642604585
+Extreme,2,28,FPSO-inspired,0.0062570141642604585
+Extreme,2,29,FPSO-inspired,0.0018230353681762993
+Extreme,2,0,PSO,0.004433978796097104
+Extreme,2,1,PSO,0.0
+Extreme,2,2,PSO,0.0062570141642604585
+Extreme,2,3,PSO,0.0062570141642604585
+Extreme,2,4,PSO,0.0018230353681762993
+Extreme,2,5,PSO,0.0018230353681762993
+Extreme,2,6,PSO,0.0018230353681762993
+Extreme,2,7,PSO,0.0062570141642604585
+Extreme,2,8,PSO,0.08693876146648405
+Extreme,2,9,PSO,0.0018230353681762993
+Extreme,2,10,PSO,0.07322760695257428
+Extreme,2,11,PSO,0.0062570141642604585
+Extreme,2,12,PSO,0.0018230353681762993
+Extreme,2,13,PSO,0.0018230353681762993
+Extreme,2,14,PSO,0.0062570141642604585
+Extreme,2,15,PSO,0.0
+Extreme,2,16,PSO,0.004433978796097104
+Extreme,2,17,PSO,0.0018230353681762993
+Extreme,2,18,PSO,0.0018230353681762993
+Extreme,2,19,PSO,0.0018230353681762993
+Extreme,2,20,PSO,0.0018230353681762993
+Extreme,2,21,PSO,0.0
+Extreme,2,22,PSO,0.0018230353681762993
+Extreme,2,23,PSO,0.0062570141642604585
+Extreme,2,24,PSO,0.0018230353681762993
+Extreme,2,25,PSO,0.0
+Extreme,2,26,PSO,0.0
+Extreme,2,27,PSO,0.0
+Extreme,2,28,PSO,0.0062570141642604585
+Extreme,2,29,PSO,0.0
+Extreme,2,0,GWO,0.1017814031326641
+Extreme,2,1,GWO,0.004433978796097104
+Extreme,2,2,GWO,0.08693876146648405
+Extreme,2,3,GWO,0.0
+Extreme,2,4,GWO,0.0
+Extreme,2,5,GWO,0.09451134602090205
+Extreme,2,6,GWO,0.0018230353681762993
+Extreme,2,7,GWO,0.0
+Extreme,2,8,GWO,0.004433978796097104
+Extreme,2,9,GWO,0.004433978796097104
+Extreme,2,10,GWO,0.0
+Extreme,2,11,GWO,0.0
+Extreme,2,12,GWO,0.0
+Extreme,2,13,GWO,0.0
+Extreme,2,14,GWO,0.0
+Extreme,2,15,GWO,0.004433978796097104
+Extreme,2,16,GWO,0.0018230353681762993
+Extreme,2,17,GWO,0.0
+Extreme,2,18,GWO,0.0337742876901138
+Extreme,2,19,GWO,0.0
+Extreme,2,20,GWO,0.0
+Extreme,2,21,GWO,0.004433978796097104
+Extreme,2,22,GWO,0.004433978796097104
+Extreme,2,23,GWO,0.0
+Extreme,2,24,GWO,0.0018230353681762993
+Extreme,2,25,GWO,0.004433978796097104
+Extreme,2,26,GWO,0.02934030889402964
+Extreme,2,27,GWO,0.1418508344123532
+Extreme,2,28,GWO,0.1476782774954604
+Extreme,2,29,GWO,0.08693876146648405
+Extreme,2,0,DE,0.004433978796097104
+Extreme,2,1,DE,0.0062570141642604585
+Extreme,2,2,DE,0.0
+Extreme,2,3,DE,0.013422037824355748
+Extreme,2,4,DE,0.04427471651287652
+Extreme,2,5,DE,0.0
+Extreme,2,6,DE,0.0062570141642604585
+Extreme,2,7,DE,0.004433978796097104
+Extreme,2,8,DE,0.0062570141642604585
+Extreme,2,9,DE,0.0062570141642604585
+Extreme,2,10,DE,0.004433978796097104
+Extreme,2,11,DE,0.004433978796097104
+Extreme,2,12,DE,0.017856016620439907
+Extreme,2,13,DE,0.0337742876901138
+Extreme,2,14,DE,0.0018230353681762993
+Extreme,2,15,DE,0.0
+Extreme,2,16,DE,0.004433978796097104
+Extreme,2,17,DE,0.05878823279742977
+Extreme,2,18,DE,0.0062570141642604585
+Extreme,2,19,DE,0.004433978796097104
+Extreme,2,20,DE,0.004433978796097104
+Extreme,2,21,DE,0.0
+Extreme,2,22,DE,0.004433978796097104
+Extreme,2,23,DE,0.0062570141642604585
+Extreme,2,24,DE,0.017856016620439907
+Extreme,2,25,DE,0.017856016620439907
+Extreme,2,26,DE,0.0018230353681762993
+Extreme,2,27,DE,0.0
+Extreme,2,28,DE,0.013422037824355748
+Extreme,2,29,DE,0.004433978796097104
+Extreme,3,0,ILS-adapted,0.003924546553360417
+Extreme,3,1,ILS-adapted,0.031542243737416216
+Extreme,3,2,ILS-adapted,0.0
+Extreme,3,3,ILS-adapted,0.0
+Extreme,3,4,ILS-adapted,0.0
+Extreme,3,5,ILS-adapted,0.0
+Extreme,3,6,ILS-adapted,0.0
+Extreme,3,7,ILS-adapted,0.0
+Extreme,3,8,ILS-adapted,0.031542243737416216
+Extreme,3,9,ILS-adapted,0.0
+Extreme,3,10,ILS-adapted,0.031542243737416216
+Extreme,3,11,ILS-adapted,0.0
+Extreme,3,12,ILS-adapted,0.0
+Extreme,3,13,ILS-adapted,0.0
+Extreme,3,14,ILS-adapted,0.03893089463841951
+Extreme,3,15,ILS-adapted,0.031542243737416216
+Extreme,3,16,ILS-adapted,0.031542243737416216
+Extreme,3,17,ILS-adapted,0.031542243737416216
+Extreme,3,18,ILS-adapted,0.0
+Extreme,3,19,ILS-adapted,0.03546679029077663
+Extreme,3,20,ILS-adapted,0.0
+Extreme,3,21,ILS-adapted,0.003924546553360417
+Extreme,3,22,ILS-adapted,0.0
+Extreme,3,23,ILS-adapted,0.0
+Extreme,3,24,ILS-adapted,0.031542243737416216
+Extreme,3,25,ILS-adapted,0.0
+Extreme,3,26,ILS-adapted,0.0
+Extreme,3,27,ILS-adapted,0.003924546553360417
+Extreme,3,28,ILS-adapted,0.031542243737416216
+Extreme,3,29,ILS-adapted,0.031542243737416216
+Extreme,3,0,FPSO-inspired,0.0
+Extreme,3,1,FPSO-inspired,0.003924546553360417
+Extreme,3,2,FPSO-inspired,0.0
+Extreme,3,3,FPSO-inspired,0.003924546553360417
+Extreme,3,4,FPSO-inspired,0.25713094438809664
+Extreme,3,5,FPSO-inspired,0.128362459432798
+Extreme,3,6,FPSO-inspired,0.128362459432798
+Extreme,3,7,FPSO-inspired,0.003924546553360417
+Extreme,3,8,FPSO-inspired,0.128362459432798
+Extreme,3,9,FPSO-inspired,0.16031072869275556
+Extreme,3,10,FPSO-inspired,0.0
+Extreme,3,11,FPSO-inspired,0.128362459432798
+Extreme,3,12,FPSO-inspired,0.003924546553360417
+Extreme,3,13,FPSO-inspired,0.16530724176262554
+Extreme,3,14,FPSO-inspired,0.0
+Extreme,3,15,FPSO-inspired,0.0
+Extreme,3,16,FPSO-inspired,0.128362459432798
+Extreme,3,17,FPSO-inspired,0.0
+Extreme,3,18,FPSO-inspired,0.03546679029077663
+Extreme,3,19,FPSO-inspired,0.0
+Extreme,3,20,FPSO-inspired,0.2921127239145139
+Extreme,3,21,FPSO-inspired,0.2829944922679837
+Extreme,3,22,FPSO-inspired,0.2921127239145139
+Extreme,3,23,FPSO-inspired,0.2921127239145139
+Extreme,3,24,FPSO-inspired,0.04285544119175958
+Extreme,3,25,FPSO-inspired,0.0
+Extreme,3,26,FPSO-inspired,0.003924546553360417
+Extreme,3,27,FPSO-inspired,0.003924546553360417
+Extreme,3,28,FPSO-inspired,0.0
+Extreme,3,29,FPSO-inspired,0.128362459432798
+Extreme,3,0,PSO,0.0
+Extreme,3,1,PSO,0.2921127239145139
+Extreme,3,2,PSO,0.623454220440813
+Extreme,3,3,PSO,0.2921127239145139
+Extreme,3,4,PSO,0.0
+Extreme,3,5,PSO,0.128362459432798
+Extreme,3,6,PSO,0.0
+Extreme,3,7,PSO,0.003924546553360417
+Extreme,3,8,PSO,0.003924546553360417
+Extreme,3,9,PSO,0.003924546553360417
+Extreme,3,10,PSO,0.0
+Extreme,3,11,PSO,0.0
+Extreme,3,12,PSO,0.0
+Extreme,3,13,PSO,0.0
+Extreme,3,14,PSO,0.0
+Extreme,3,15,PSO,0.003924546553360417
+Extreme,3,16,PSO,0.128362459432798
+Extreme,3,17,PSO,0.0
+Extreme,3,18,PSO,0.128362459432798
+Extreme,3,19,PSO,0.0
+Extreme,3,20,PSO,0.003924546553360417
+Extreme,3,21,PSO,0.0
+Extreme,3,22,PSO,0.0
+Extreme,3,23,PSO,0.003924546553360417
+Extreme,3,24,PSO,0.128362459432798
+Extreme,3,25,PSO,0.0
+Extreme,3,26,PSO,0.003924546553360417
+Extreme,3,27,PSO,0.0
+Extreme,3,28,PSO,0.2921127239145139
+Extreme,3,29,PSO,0.4179280458535113
+Extreme,3,0,GWO,0.13964345057361743
+Extreme,3,1,GWO,0.003924546553360417
+Extreme,3,2,GWO,0.13964345057361743
+Extreme,3,3,GWO,0.1357511103338013
+Extreme,3,4,GWO,0.128362459432798
+Extreme,3,5,GWO,0.0
+Extreme,3,6,GWO,0.003924546553360417
+Extreme,3,7,GWO,0.2921127239145139
+Extreme,3,8,GWO,0.2829944922679837
+Extreme,3,9,GWO,0.128362459432798
+Extreme,3,10,GWO,0.4179280458535113
+Extreme,3,11,GWO,0.2921127239145139
+Extreme,3,12,GWO,0.003924546553360417
+Extreme,3,13,GWO,0.0
+Extreme,3,14,GWO,0.003924546553360417
+Extreme,3,15,GWO,0.003924546553360417
+Extreme,3,16,GWO,0.2921127239145139
+Extreme,3,17,GWO,0.2921127239145139
+Extreme,3,18,GWO,0.25713094438809664
+Extreme,3,19,GWO,0.128362459432798
+Extreme,3,20,GWO,0.003924546553360417
+Extreme,3,21,GWO,0.0
+Extreme,3,22,GWO,0.003924546553360417
+Extreme,3,23,GWO,0.0
+Extreme,3,24,GWO,0.0
+Extreme,3,25,GWO,0.0
+Extreme,3,26,GWO,0.003924546553360417
+Extreme,3,27,GWO,0.0
+Extreme,3,28,GWO,0.003924546553360417
+Extreme,3,29,GWO,0.1357511103338013
+Extreme,3,0,DE,0.003924546553360417
+Extreme,3,1,DE,0.128362459432798
+Extreme,3,2,DE,0.04285544119175958
+Extreme,3,3,DE,0.0
+Extreme,3,4,DE,0.03546679029077663
+Extreme,3,5,DE,0.003924546553360417
+Extreme,3,6,DE,0.03893089463841951
+Extreme,3,7,DE,0.128362459432798
+Extreme,3,8,DE,0.03546679029077663
+Extreme,3,9,DE,0.0
+Extreme,3,10,DE,0.16031072869275556
+Extreme,3,11,DE,0.03546679029077663
+Extreme,3,12,DE,0.031542243737416216
+Extreme,3,13,DE,0.0
+Extreme,3,14,DE,0.03893089463841951
+Extreme,3,15,DE,0.031542243737416216
+Extreme,3,16,DE,0.031542243737416216
+Extreme,3,17,DE,0.003924546553360417
+Extreme,3,18,DE,0.04285544119175958
+Extreme,3,19,DE,0.03546679029077663
+Extreme,3,20,DE,0.0
+Extreme,3,21,DE,0.031542243737416216
+Extreme,3,22,DE,0.003924546553360417
+Extreme,3,23,DE,0.0
+Extreme,3,24,DE,0.16530724176262554
+Extreme,3,25,DE,0.03546679029077663
+Extreme,3,26,DE,0.0
+Extreme,3,27,DE,0.128362459432798
+Extreme,3,28,DE,0.20086966242598567
+Extreme,3,29,DE,0.04285544119175958
+Extreme,4,0,ILS-adapted,0.0
+Extreme,4,1,ILS-adapted,0.019246773670859113
+Extreme,4,2,ILS-adapted,0.0
+Extreme,4,3,ILS-adapted,0.0
+Extreme,4,4,ILS-adapted,0.011191066635637173
+Extreme,4,5,ILS-adapted,0.019246773670859113
+Extreme,4,6,ILS-adapted,0.0
+Extreme,4,7,ILS-adapted,0.0
+Extreme,4,8,ILS-adapted,0.0
+Extreme,4,9,ILS-adapted,0.0
+Extreme,4,10,ILS-adapted,0.0
+Extreme,4,11,ILS-adapted,0.0
+Extreme,4,12,ILS-adapted,0.025514965787844925
+Extreme,4,13,ILS-adapted,0.017459258752622983
+Extreme,4,14,ILS-adapted,0.0
+Extreme,4,15,ILS-adapted,0.0
+Extreme,4,16,ILS-adapted,0.0
+Extreme,4,17,ILS-adapted,0.0
+Extreme,4,18,ILS-adapted,0.0
+Extreme,4,19,ILS-adapted,0.0
+Extreme,4,20,ILS-adapted,0.011191066635637173
+Extreme,4,21,ILS-adapted,0.019246773670859113
+Extreme,4,22,ILS-adapted,0.011191066635637173
+Extreme,4,23,ILS-adapted,0.0
+Extreme,4,24,ILS-adapted,0.0
+Extreme,4,25,ILS-adapted,0.0
+Extreme,4,26,ILS-adapted,0.017459258752622983
+Extreme,4,27,ILS-adapted,0.0
+Extreme,4,28,ILS-adapted,0.0
+Extreme,4,29,ILS-adapted,0.017459258752622983
+Extreme,4,0,FPSO-inspired,0.0
+Extreme,4,1,FPSO-inspired,0.011191066635637173
+Extreme,4,2,FPSO-inspired,0.011191066635637173
+Extreme,4,3,FPSO-inspired,0.0
+Extreme,4,4,FPSO-inspired,0.0
+Extreme,4,5,FPSO-inspired,0.011191066635637173
+Extreme,4,6,FPSO-inspired,0.0
+Extreme,4,7,FPSO-inspired,0.0
+Extreme,4,8,FPSO-inspired,0.011191066635637173
+Extreme,4,9,FPSO-inspired,0.011191066635637173
+Extreme,4,10,FPSO-inspired,0.017459258752622983
+Extreme,4,11,FPSO-inspired,0.0
+Extreme,4,12,FPSO-inspired,0.0
+Extreme,4,13,FPSO-inspired,0.0
+Extreme,4,14,FPSO-inspired,0.0
+Extreme,4,15,FPSO-inspired,0.011191066635637173
+Extreme,4,16,FPSO-inspired,0.0
+Extreme,4,17,FPSO-inspired,0.017459258752622983
+Extreme,4,18,FPSO-inspired,0.0
+Extreme,4,19,FPSO-inspired,0.0
+Extreme,4,20,FPSO-inspired,0.0
+Extreme,4,21,FPSO-inspired,0.011191066635637173
+Extreme,4,22,FPSO-inspired,0.19331735621016427
+Extreme,4,23,FPSO-inspired,0.19033210460357472
+Extreme,4,24,FPSO-inspired,0.0
+Extreme,4,25,FPSO-inspired,0.0
+Extreme,4,26,FPSO-inspired,0.0
+Extreme,4,27,FPSO-inspired,0.0
+Extreme,4,28,FPSO-inspired,0.025514965787844925
+Extreme,4,29,FPSO-inspired,0.011191066635637173
+Extreme,4,0,PSO,0.0
+Extreme,4,1,PSO,0.017459258752622983
+Extreme,4,2,PSO,0.011191066635637173
+Extreme,4,3,PSO,0.2077913633561845
+Extreme,4,4,PSO,0.0
+Extreme,4,5,PSO,0.017459258752622983
+Extreme,4,6,PSO,0.03670603242346892
+Extreme,4,7,PSO,0.017459258752622983
+Extreme,4,8,PSO,0.0
+Extreme,4,9,PSO,0.2077913633561845
+Extreme,4,10,PSO,0.011191066635637173
+Extreme,4,11,PSO,0.017459258752622983
+Extreme,4,12,PSO,0.0
+Extreme,4,13,PSO,0.19660029672054735
+Extreme,4,14,PSO,0.017459258752622983
+Extreme,4,15,PSO,0.0
+Extreme,4,16,PSO,0.011191066635637173
+Extreme,4,17,PSO,0.017459258752622983
+Extreme,4,18,PSO,0.0
+Extreme,4,19,PSO,0.017459258752622983
+Extreme,4,20,PSO,0.017459258752622983
+Extreme,4,21,PSO,0.017459258752622983
+Extreme,4,22,PSO,0.0
+Extreme,4,23,PSO,0.011191066635637173
+Extreme,4,24,PSO,0.0
+Extreme,4,25,PSO,0.017459258752622983
+Extreme,4,26,PSO,0.011191066635637173
+Extreme,4,27,PSO,0.017459258752622983
+Extreme,4,28,PSO,0.017459258752622983
+Extreme,4,29,PSO,0.025514965787844925
+Extreme,4,0,GWO,0.22666489293737624
+Extreme,4,1,GWO,0.19033210460357472
+Extreme,4,2,GWO,0.22666489293737624
+Extreme,4,3,GWO,0.011191066635637173
+Extreme,4,4,GWO,0.19660029672054735
+Extreme,4,5,GWO,0.017459258752622983
+Extreme,4,6,GWO,0.017459258752622983
+Extreme,4,7,GWO,0.19660029672054735
+Extreme,4,8,GWO,0.0
+Extreme,4,9,GWO,0.0
+Extreme,4,10,GWO,0.017459258752622983
+Extreme,4,11,GWO,0.170977605212912
+Extreme,4,12,GWO,0.11684574956124136
+Extreme,4,13,GWO,0.017459258752622983
+Extreme,4,14,GWO,0.019246773670859113
+Extreme,4,15,GWO,0.0
+Extreme,4,16,GWO,0.011191066635637173
+Extreme,4,17,GWO,0.017459258752622983
+Extreme,4,18,GWO,0.0
+Extreme,4,19,GWO,0.0
+Extreme,4,20,GWO,0.017459258752622983
+Extreme,4,21,GWO,0.017459258752622983
+Extreme,4,22,GWO,0.0
+Extreme,4,23,GWO,0.22666489293737624
+Extreme,4,24,GWO,0.12482831612291322
+Extreme,4,25,GWO,0.05358616986071911
+Extreme,4,26,GWO,0.19033210460357472
+Extreme,4,27,GWO,0.2246715007934347
+Extreme,4,28,GWO,0.2077913633561845
+Extreme,4,29,GWO,0.19341262657559782
+Extreme,4,0,DE,0.0
+Extreme,4,1,DE,0.017459258752622983
+Extreme,4,2,DE,0.017459258752622983
+Extreme,4,3,DE,0.011191066635637173
+Extreme,4,4,DE,0.011191066635637173
+Extreme,4,5,DE,0.0
+Extreme,4,6,DE,0.0
+Extreme,4,7,DE,0.019246773670859113
+Extreme,4,8,DE,0.0
+Extreme,4,9,DE,0.011191066635637173
+Extreme,4,10,DE,0.017459258752622983
+Extreme,4,11,DE,0.0
+Extreme,4,12,DE,0.011191066635637173
+Extreme,4,13,DE,0.0
+Extreme,4,14,DE,0.0
+Extreme,4,15,DE,0.017459258752622983
+Extreme,4,16,DE,0.0
+Extreme,4,17,DE,0.03670603242346892
+Extreme,4,18,DE,0.017459258752622983
+Extreme,4,19,DE,0.0
+Extreme,4,20,DE,0.0
+Extreme,4,21,DE,0.017459258752622983
+Extreme,4,22,DE,0.025514965787844925
+Extreme,4,23,DE,0.017459258752622983
+Extreme,4,24,DE,0.011191066635637173
+Extreme,4,25,DE,0.0
+Extreme,4,26,DE,0.0
+Extreme,4,27,DE,0.0
+Extreme,4,28,DE,0.011191066635637173
+Extreme,4,29,DE,0.0
+Moderate,0,0,RR-ILS,0.0
+Moderate,0,1,RR-ILS,0.0
+Moderate,0,2,RR-ILS,0.0
+Moderate,0,3,RR-ILS,0.0
+Moderate,0,4,RR-ILS,0.0
+Moderate,0,5,RR-ILS,0.0
+Moderate,0,6,RR-ILS,0.0
+Moderate,0,7,RR-ILS,0.0
+Moderate,0,8,RR-ILS,0.0
+Moderate,0,9,RR-ILS,0.0
+Moderate,0,10,RR-ILS,0.0
+Moderate,0,11,RR-ILS,0.0
+Moderate,0,12,RR-ILS,0.0
+Moderate,0,13,RR-ILS,0.0
+Moderate,0,14,RR-ILS,0.0
+Moderate,0,15,RR-ILS,0.0
+Moderate,0,16,RR-ILS,0.0
+Moderate,0,17,RR-ILS,0.0
+Moderate,0,18,RR-ILS,0.0
+Moderate,0,19,RR-ILS,0.0
+Moderate,0,20,RR-ILS,0.0
+Moderate,0,21,RR-ILS,0.0
+Moderate,0,22,RR-ILS,0.0
+Moderate,0,23,RR-ILS,0.0
+Moderate,0,24,RR-ILS,0.0
+Moderate,0,25,RR-ILS,0.0
+Moderate,0,26,RR-ILS,0.0
+Moderate,0,27,RR-ILS,0.0
+Moderate,0,28,RR-ILS,0.0
+Moderate,0,29,RR-ILS,0.0
+Moderate,1,0,RR-ILS,0.0
+Moderate,1,1,RR-ILS,0.0
+Moderate,1,2,RR-ILS,0.0
+Moderate,1,3,RR-ILS,0.0
+Moderate,1,4,RR-ILS,0.0
+Moderate,1,5,RR-ILS,0.0
+Moderate,1,6,RR-ILS,0.0
+Moderate,1,7,RR-ILS,0.0
+Moderate,1,8,RR-ILS,0.0
+Moderate,1,9,RR-ILS,0.0
+Moderate,1,10,RR-ILS,0.0
+Moderate,1,11,RR-ILS,0.0
+Moderate,1,12,RR-ILS,0.0
+Moderate,1,13,RR-ILS,0.0
+Moderate,1,14,RR-ILS,0.0
+Moderate,1,15,RR-ILS,0.0
+Moderate,1,16,RR-ILS,0.0
+Moderate,1,17,RR-ILS,0.0
+Moderate,1,18,RR-ILS,0.0
+Moderate,1,19,RR-ILS,0.0
+Moderate,1,20,RR-ILS,0.0
+Moderate,1,21,RR-ILS,0.0
+Moderate,1,22,RR-ILS,0.0
+Moderate,1,23,RR-ILS,0.0
+Moderate,1,24,RR-ILS,0.0
+Moderate,1,25,RR-ILS,0.0
+Moderate,1,26,RR-ILS,0.0
+Moderate,1,27,RR-ILS,0.0
+Moderate,1,28,RR-ILS,0.0
+Moderate,1,29,RR-ILS,0.0
+Moderate,2,0,RR-ILS,0.0
+Moderate,2,1,RR-ILS,0.0
+Moderate,2,2,RR-ILS,0.0
+Moderate,2,3,RR-ILS,0.0
+Moderate,2,4,RR-ILS,0.0
+Moderate,2,5,RR-ILS,0.0
+Moderate,2,6,RR-ILS,0.0
+Moderate,2,7,RR-ILS,0.0
+Moderate,2,8,RR-ILS,0.0
+Moderate,2,9,RR-ILS,0.0
+Moderate,2,10,RR-ILS,0.0
+Moderate,2,11,RR-ILS,0.0
+Moderate,2,12,RR-ILS,0.0
+Moderate,2,13,RR-ILS,0.0
+Moderate,2,14,RR-ILS,0.0
+Moderate,2,15,RR-ILS,0.0
+Moderate,2,16,RR-ILS,0.0
+Moderate,2,17,RR-ILS,0.0
+Moderate,2,18,RR-ILS,0.0
+Moderate,2,19,RR-ILS,0.0
+Moderate,2,20,RR-ILS,0.0
+Moderate,2,21,RR-ILS,0.0
+Moderate,2,22,RR-ILS,0.0
+Moderate,2,23,RR-ILS,0.0
+Moderate,2,24,RR-ILS,0.0
+Moderate,2,25,RR-ILS,0.0
+Moderate,2,26,RR-ILS,0.0
+Moderate,2,27,RR-ILS,0.0
+Moderate,2,28,RR-ILS,0.0
+Moderate,2,29,RR-ILS,0.0
+Moderate,3,0,RR-ILS,0.0
+Moderate,3,1,RR-ILS,0.0
+Moderate,3,2,RR-ILS,0.0
+Moderate,3,3,RR-ILS,0.0
+Moderate,3,4,RR-ILS,0.0
+Moderate,3,5,RR-ILS,0.0
+Moderate,3,6,RR-ILS,0.0
+Moderate,3,7,RR-ILS,0.0
+Moderate,3,8,RR-ILS,0.0
+Moderate,3,9,RR-ILS,0.0
+Moderate,3,10,RR-ILS,0.0
+Moderate,3,11,RR-ILS,0.0
+Moderate,3,12,RR-ILS,0.0
+Moderate,3,13,RR-ILS,0.0
+Moderate,3,14,RR-ILS,0.0
+Moderate,3,15,RR-ILS,0.0
+Moderate,3,16,RR-ILS,0.0
+Moderate,3,17,RR-ILS,0.0
+Moderate,3,18,RR-ILS,0.0
+Moderate,3,19,RR-ILS,0.0
+Moderate,3,20,RR-ILS,0.0
+Moderate,3,21,RR-ILS,0.0
+Moderate,3,22,RR-ILS,0.0
+Moderate,3,23,RR-ILS,0.0
+Moderate,3,24,RR-ILS,0.0
+Moderate,3,25,RR-ILS,0.0
+Moderate,3,26,RR-ILS,0.0
+Moderate,3,27,RR-ILS,0.0
+Moderate,3,28,RR-ILS,0.0
+Moderate,3,29,RR-ILS,0.0
+Moderate,4,0,RR-ILS,0.0
+Moderate,4,1,RR-ILS,0.0
+Moderate,4,2,RR-ILS,0.0
+Moderate,4,3,RR-ILS,0.0
+Moderate,4,4,RR-ILS,0.0
+Moderate,4,5,RR-ILS,0.0
+Moderate,4,6,RR-ILS,0.0
+Moderate,4,7,RR-ILS,0.0
+Moderate,4,8,RR-ILS,0.0
+Moderate,4,9,RR-ILS,0.0
+Moderate,4,10,RR-ILS,0.0
+Moderate,4,11,RR-ILS,0.0
+Moderate,4,12,RR-ILS,0.0
+Moderate,4,13,RR-ILS,0.0
+Moderate,4,14,RR-ILS,0.0
+Moderate,4,15,RR-ILS,0.0
+Moderate,4,16,RR-ILS,0.0
+Moderate,4,17,RR-ILS,0.0
+Moderate,4,18,RR-ILS,0.0
+Moderate,4,19,RR-ILS,0.0
+Moderate,4,20,RR-ILS,0.0
+Moderate,4,21,RR-ILS,0.0
+Moderate,4,22,RR-ILS,0.0
+Moderate,4,23,RR-ILS,0.0
+Moderate,4,24,RR-ILS,0.0
+Moderate,4,25,RR-ILS,0.0
+Moderate,4,26,RR-ILS,0.0
+Moderate,4,27,RR-ILS,0.0
+Moderate,4,28,RR-ILS,0.0
+Moderate,4,29,RR-ILS,0.0
+Severe,0,0,RR-ILS,0.0
+Severe,0,1,RR-ILS,0.0
+Severe,0,2,RR-ILS,0.0
+Severe,0,3,RR-ILS,0.0
+Severe,0,4,RR-ILS,0.0
+Severe,0,5,RR-ILS,0.0
+Severe,0,6,RR-ILS,0.0
+Severe,0,7,RR-ILS,0.0
+Severe,0,8,RR-ILS,0.0
+Severe,0,9,RR-ILS,0.0
+Severe,0,10,RR-ILS,0.0
+Severe,0,11,RR-ILS,0.0
+Severe,0,12,RR-ILS,0.0
+Severe,0,13,RR-ILS,0.0
+Severe,0,14,RR-ILS,0.0
+Severe,0,15,RR-ILS,0.0
+Severe,0,16,RR-ILS,0.0
+Severe,0,17,RR-ILS,0.0
+Severe,0,18,RR-ILS,0.0
+Severe,0,19,RR-ILS,0.0
+Severe,0,20,RR-ILS,0.0
+Severe,0,21,RR-ILS,0.0
+Severe,0,22,RR-ILS,0.0
+Severe,0,23,RR-ILS,0.0
+Severe,0,24,RR-ILS,0.0
+Severe,0,25,RR-ILS,0.0
+Severe,0,26,RR-ILS,0.0
+Severe,0,27,RR-ILS,0.0
+Severe,0,28,RR-ILS,0.0
+Severe,0,29,RR-ILS,0.0
+Severe,1,0,RR-ILS,0.0
+Severe,1,1,RR-ILS,0.0
+Severe,1,2,RR-ILS,0.0
+Severe,1,3,RR-ILS,0.0
+Severe,1,4,RR-ILS,0.0
+Severe,1,5,RR-ILS,0.0
+Severe,1,6,RR-ILS,0.0
+Severe,1,7,RR-ILS,0.0
+Severe,1,8,RR-ILS,0.0
+Severe,1,9,RR-ILS,0.0
+Severe,1,10,RR-ILS,0.0
+Severe,1,11,RR-ILS,0.0
+Severe,1,12,RR-ILS,0.0
+Severe,1,13,RR-ILS,0.0
+Severe,1,14,RR-ILS,0.0
+Severe,1,15,RR-ILS,0.0
+Severe,1,16,RR-ILS,0.0
+Severe,1,17,RR-ILS,0.0
+Severe,1,18,RR-ILS,0.0
+Severe,1,19,RR-ILS,0.0
+Severe,1,20,RR-ILS,0.0
+Severe,1,21,RR-ILS,0.0
+Severe,1,22,RR-ILS,0.0
+Severe,1,23,RR-ILS,0.0
+Severe,1,24,RR-ILS,0.0
+Severe,1,25,RR-ILS,0.0
+Severe,1,26,RR-ILS,0.0
+Severe,1,27,RR-ILS,0.0
+Severe,1,28,RR-ILS,0.0
+Severe,1,29,RR-ILS,0.0
+Severe,2,0,RR-ILS,0.0
+Severe,2,1,RR-ILS,0.0
+Severe,2,2,RR-ILS,0.0
+Severe,2,3,RR-ILS,0.0
+Severe,2,4,RR-ILS,0.0
+Severe,2,5,RR-ILS,0.0
+Severe,2,6,RR-ILS,0.0
+Severe,2,7,RR-ILS,0.0
+Severe,2,8,RR-ILS,0.0
+Severe,2,9,RR-ILS,0.0
+Severe,2,10,RR-ILS,0.0
+Severe,2,11,RR-ILS,0.0
+Severe,2,12,RR-ILS,0.0
+Severe,2,13,RR-ILS,0.0
+Severe,2,14,RR-ILS,0.0
+Severe,2,15,RR-ILS,0.0
+Severe,2,16,RR-ILS,0.0
+Severe,2,17,RR-ILS,0.0
+Severe,2,18,RR-ILS,0.0
+Severe,2,19,RR-ILS,0.0
+Severe,2,20,RR-ILS,0.0
+Severe,2,21,RR-ILS,0.0
+Severe,2,22,RR-ILS,0.0
+Severe,2,23,RR-ILS,0.0
+Severe,2,24,RR-ILS,0.0
+Severe,2,25,RR-ILS,0.0
+Severe,2,26,RR-ILS,0.0
+Severe,2,27,RR-ILS,0.0
+Severe,2,28,RR-ILS,0.0
+Severe,2,29,RR-ILS,0.0
+Severe,3,0,RR-ILS,0.0
+Severe,3,1,RR-ILS,0.0
+Severe,3,2,RR-ILS,0.0
+Severe,3,3,RR-ILS,0.0
+Severe,3,4,RR-ILS,0.0
+Severe,3,5,RR-ILS,0.0
+Severe,3,6,RR-ILS,0.0
+Severe,3,7,RR-ILS,0.0
+Severe,3,8,RR-ILS,0.0
+Severe,3,9,RR-ILS,0.0
+Severe,3,10,RR-ILS,0.0
+Severe,3,11,RR-ILS,0.0
+Severe,3,12,RR-ILS,0.0
+Severe,3,13,RR-ILS,0.0
+Severe,3,14,RR-ILS,0.0
+Severe,3,15,RR-ILS,0.0
+Severe,3,16,RR-ILS,0.0
+Severe,3,17,RR-ILS,0.0
+Severe,3,18,RR-ILS,0.0
+Severe,3,19,RR-ILS,0.0
+Severe,3,20,RR-ILS,0.0
+Severe,3,21,RR-ILS,0.0
+Severe,3,22,RR-ILS,0.0
+Severe,3,23,RR-ILS,0.0
+Severe,3,24,RR-ILS,0.0
+Severe,3,25,RR-ILS,0.0
+Severe,3,26,RR-ILS,0.0
+Severe,3,27,RR-ILS,0.0
+Severe,3,28,RR-ILS,0.0
+Severe,3,29,RR-ILS,0.0
+Severe,4,0,RR-ILS,0.0
+Severe,4,1,RR-ILS,0.0
+Severe,4,2,RR-ILS,0.0
+Severe,4,3,RR-ILS,0.0
+Severe,4,4,RR-ILS,0.0
+Severe,4,5,RR-ILS,0.0
+Severe,4,6,RR-ILS,0.0
+Severe,4,7,RR-ILS,0.0
+Severe,4,8,RR-ILS,0.0
+Severe,4,9,RR-ILS,0.0
+Severe,4,10,RR-ILS,0.0
+Severe,4,11,RR-ILS,0.0
+Severe,4,12,RR-ILS,0.0
+Severe,4,13,RR-ILS,0.0
+Severe,4,14,RR-ILS,0.0
+Severe,4,15,RR-ILS,0.0
+Severe,4,16,RR-ILS,0.0
+Severe,4,17,RR-ILS,0.0
+Severe,4,18,RR-ILS,0.0
+Severe,4,19,RR-ILS,0.0
+Severe,4,20,RR-ILS,0.0
+Severe,4,21,RR-ILS,0.0
+Severe,4,22,RR-ILS,0.0
+Severe,4,23,RR-ILS,0.0
+Severe,4,24,RR-ILS,0.0
+Severe,4,25,RR-ILS,0.0
+Severe,4,26,RR-ILS,0.0
+Severe,4,27,RR-ILS,0.0
+Severe,4,28,RR-ILS,0.0
+Severe,4,29,RR-ILS,0.0
+Extreme,0,0,RR-ILS,0.0
+Extreme,0,1,RR-ILS,0.0
+Extreme,0,2,RR-ILS,0.0
+Extreme,0,3,RR-ILS,0.0
+Extreme,0,4,RR-ILS,0.0
+Extreme,0,5,RR-ILS,0.0
+Extreme,0,6,RR-ILS,0.0
+Extreme,0,7,RR-ILS,0.0
+Extreme,0,8,RR-ILS,0.0
+Extreme,0,9,RR-ILS,0.0
+Extreme,0,10,RR-ILS,0.0
+Extreme,0,11,RR-ILS,0.0
+Extreme,0,12,RR-ILS,0.0
+Extreme,0,13,RR-ILS,0.0
+Extreme,0,14,RR-ILS,0.0
+Extreme,0,15,RR-ILS,0.0
+Extreme,0,16,RR-ILS,0.0
+Extreme,0,17,RR-ILS,0.0
+Extreme,0,18,RR-ILS,0.0
+Extreme,0,19,RR-ILS,0.0
+Extreme,0,20,RR-ILS,0.0
+Extreme,0,21,RR-ILS,0.0
+Extreme,0,22,RR-ILS,0.0
+Extreme,0,23,RR-ILS,0.0
+Extreme,0,24,RR-ILS,0.0
+Extreme,0,25,RR-ILS,0.0
+Extreme,0,26,RR-ILS,0.0
+Extreme,0,27,RR-ILS,0.0
+Extreme,0,28,RR-ILS,0.0
+Extreme,0,29,RR-ILS,0.0
+Extreme,1,0,RR-ILS,0.0
+Extreme,1,1,RR-ILS,0.0
+Extreme,1,2,RR-ILS,0.0
+Extreme,1,3,RR-ILS,0.0
+Extreme,1,4,RR-ILS,0.0
+Extreme,1,5,RR-ILS,0.0
+Extreme,1,6,RR-ILS,0.0
+Extreme,1,7,RR-ILS,0.0
+Extreme,1,8,RR-ILS,0.0
+Extreme,1,9,RR-ILS,0.0
+Extreme,1,10,RR-ILS,0.0
+Extreme,1,11,RR-ILS,0.0
+Extreme,1,12,RR-ILS,0.0
+Extreme,1,13,RR-ILS,0.0
+Extreme,1,14,RR-ILS,0.0
+Extreme,1,15,RR-ILS,0.0
+Extreme,1,16,RR-ILS,0.0
+Extreme,1,17,RR-ILS,0.0
+Extreme,1,18,RR-ILS,0.0
+Extreme,1,19,RR-ILS,0.0
+Extreme,1,20,RR-ILS,0.0
+Extreme,1,21,RR-ILS,0.0
+Extreme,1,22,RR-ILS,0.0
+Extreme,1,23,RR-ILS,0.0
+Extreme,1,24,RR-ILS,0.0
+Extreme,1,25,RR-ILS,0.0
+Extreme,1,26,RR-ILS,0.0
+Extreme,1,27,RR-ILS,0.0
+Extreme,1,28,RR-ILS,0.0
+Extreme,1,29,RR-ILS,0.0
+Extreme,2,0,RR-ILS,0.0
+Extreme,2,1,RR-ILS,0.0018230353681762993
+Extreme,2,2,RR-ILS,0.0
+Extreme,2,3,RR-ILS,0.0
+Extreme,2,4,RR-ILS,0.0
+Extreme,2,5,RR-ILS,0.0
+Extreme,2,6,RR-ILS,0.0018230353681762993
+Extreme,2,7,RR-ILS,0.0
+Extreme,2,8,RR-ILS,0.0018230353681762993
+Extreme,2,9,RR-ILS,0.0
+Extreme,2,10,RR-ILS,0.0018230353681762993
+Extreme,2,11,RR-ILS,0.0
+Extreme,2,12,RR-ILS,0.0
+Extreme,2,13,RR-ILS,0.0018230353681762993
+Extreme,2,14,RR-ILS,0.0018230353681762993
+Extreme,2,15,RR-ILS,0.0018230353681762993
+Extreme,2,16,RR-ILS,0.0
+Extreme,2,17,RR-ILS,0.0
+Extreme,2,18,RR-ILS,0.0018230353681762993
+Extreme,2,19,RR-ILS,0.0
+Extreme,2,20,RR-ILS,0.0018230353681762993
+Extreme,2,21,RR-ILS,0.0
+Extreme,2,22,RR-ILS,0.0018230353681762993
+Extreme,2,23,RR-ILS,0.0018230353681762993
+Extreme,2,24,RR-ILS,0.0
+Extreme,2,25,RR-ILS,0.0018230353681762993
+Extreme,2,26,RR-ILS,0.0018230353681762993
+Extreme,2,27,RR-ILS,0.0018230353681762993
+Extreme,2,28,RR-ILS,0.0
+Extreme,2,29,RR-ILS,0.0018230353681762993
+Extreme,3,0,RR-ILS,0.0
+Extreme,3,1,RR-ILS,0.0
+Extreme,3,2,RR-ILS,0.0
+Extreme,3,3,RR-ILS,0.0
+Extreme,3,4,RR-ILS,0.0
+Extreme,3,5,RR-ILS,0.0
+Extreme,3,6,RR-ILS,0.0
+Extreme,3,7,RR-ILS,0.0
+Extreme,3,8,RR-ILS,0.0
+Extreme,3,9,RR-ILS,0.0
+Extreme,3,10,RR-ILS,0.0
+Extreme,3,11,RR-ILS,0.0
+Extreme,3,12,RR-ILS,0.0
+Extreme,3,13,RR-ILS,0.0
+Extreme,3,14,RR-ILS,0.0
+Extreme,3,15,RR-ILS,0.0
+Extreme,3,16,RR-ILS,0.0
+Extreme,3,17,RR-ILS,0.0
+Extreme,3,18,RR-ILS,0.0
+Extreme,3,19,RR-ILS,0.0
+Extreme,3,20,RR-ILS,0.0
+Extreme,3,21,RR-ILS,0.0
+Extreme,3,22,RR-ILS,0.0
+Extreme,3,23,RR-ILS,0.0
+Extreme,3,24,RR-ILS,0.0
+Extreme,3,25,RR-ILS,0.0
+Extreme,3,26,RR-ILS,0.0
+Extreme,3,27,RR-ILS,0.0
+Extreme,3,28,RR-ILS,0.0
+Extreme,3,29,RR-ILS,0.0
+Extreme,4,0,RR-ILS,0.0
+Extreme,4,1,RR-ILS,0.0
+Extreme,4,2,RR-ILS,0.0
+Extreme,4,3,RR-ILS,0.0
+Extreme,4,4,RR-ILS,0.0
+Extreme,4,5,RR-ILS,0.0
+Extreme,4,6,RR-ILS,0.0
+Extreme,4,7,RR-ILS,0.0
+Extreme,4,8,RR-ILS,0.0
+Extreme,4,9,RR-ILS,0.0
+Extreme,4,10,RR-ILS,0.0
+Extreme,4,11,RR-ILS,0.0
+Extreme,4,12,RR-ILS,0.0
+Extreme,4,13,RR-ILS,0.0
+Extreme,4,14,RR-ILS,0.0
+Extreme,4,15,RR-ILS,0.0
+Extreme,4,16,RR-ILS,0.0
+Extreme,4,17,RR-ILS,0.0
+Extreme,4,18,RR-ILS,0.0
+Extreme,4,19,RR-ILS,0.0
+Extreme,4,20,RR-ILS,0.0
+Extreme,4,21,RR-ILS,0.0
+Extreme,4,22,RR-ILS,0.0
+Extreme,4,23,RR-ILS,0.0
+Extreme,4,24,RR-ILS,0.0
+Extreme,4,25,RR-ILS,0.0
+Extreme,4,26,RR-ILS,0.0
+Extreme,4,27,RR-ILS,0.0
+Extreme,4,28,RR-ILS,0.0
+Extreme,4,29,RR-ILS,0.0
+Moderate,0,0,RR-ILS (no MG start),0.0
+Moderate,0,1,RR-ILS (no MG start),0.0
+Moderate,0,2,RR-ILS (no MG start),0.0
+Moderate,0,3,RR-ILS (no MG start),0.0
+Moderate,0,4,RR-ILS (no MG start),0.0
+Moderate,0,5,RR-ILS (no MG start),0.0
+Moderate,0,6,RR-ILS (no MG start),0.0
+Moderate,0,7,RR-ILS (no MG start),0.0
+Moderate,0,8,RR-ILS (no MG start),0.0
+Moderate,0,9,RR-ILS (no MG start),0.0
+Moderate,0,10,RR-ILS (no MG start),0.0
+Moderate,0,11,RR-ILS (no MG start),0.0
+Moderate,0,12,RR-ILS (no MG start),0.0
+Moderate,0,13,RR-ILS (no MG start),0.0
+Moderate,0,14,RR-ILS (no MG start),0.0
+Moderate,0,15,RR-ILS (no MG start),0.0
+Moderate,0,16,RR-ILS (no MG start),0.0
+Moderate,0,17,RR-ILS (no MG start),0.0
+Moderate,0,18,RR-ILS (no MG start),0.0
+Moderate,0,19,RR-ILS (no MG start),0.0
+Moderate,0,20,RR-ILS (no MG start),0.0
+Moderate,0,21,RR-ILS (no MG start),0.0
+Moderate,0,22,RR-ILS (no MG start),0.0
+Moderate,0,23,RR-ILS (no MG start),0.0
+Moderate,0,24,RR-ILS (no MG start),0.0
+Moderate,0,25,RR-ILS (no MG start),0.0
+Moderate,0,26,RR-ILS (no MG start),0.0
+Moderate,0,27,RR-ILS (no MG start),0.0
+Moderate,0,28,RR-ILS (no MG start),0.0
+Moderate,0,29,RR-ILS (no MG start),0.0
+Moderate,1,0,RR-ILS (no MG start),0.0
+Moderate,1,1,RR-ILS (no MG start),0.0
+Moderate,1,2,RR-ILS (no MG start),0.0
+Moderate,1,3,RR-ILS (no MG start),0.0
+Moderate,1,4,RR-ILS (no MG start),0.0
+Moderate,1,5,RR-ILS (no MG start),0.0
+Moderate,1,6,RR-ILS (no MG start),0.0
+Moderate,1,7,RR-ILS (no MG start),0.0
+Moderate,1,8,RR-ILS (no MG start),0.0
+Moderate,1,9,RR-ILS (no MG start),0.0
+Moderate,1,10,RR-ILS (no MG start),0.0
+Moderate,1,11,RR-ILS (no MG start),0.0
+Moderate,1,12,RR-ILS (no MG start),0.0
+Moderate,1,13,RR-ILS (no MG start),0.0
+Moderate,1,14,RR-ILS (no MG start),0.0
+Moderate,1,15,RR-ILS (no MG start),0.0
+Moderate,1,16,RR-ILS (no MG start),0.0
+Moderate,1,17,RR-ILS (no MG start),0.0
+Moderate,1,18,RR-ILS (no MG start),0.0
+Moderate,1,19,RR-ILS (no MG start),0.0
+Moderate,1,20,RR-ILS (no MG start),0.0
+Moderate,1,21,RR-ILS (no MG start),0.0
+Moderate,1,22,RR-ILS (no MG start),0.0
+Moderate,1,23,RR-ILS (no MG start),0.0
+Moderate,1,24,RR-ILS (no MG start),0.0
+Moderate,1,25,RR-ILS (no MG start),0.0
+Moderate,1,26,RR-ILS (no MG start),0.0
+Moderate,1,27,RR-ILS (no MG start),0.0
+Moderate,1,28,RR-ILS (no MG start),0.0
+Moderate,1,29,RR-ILS (no MG start),0.0
+Moderate,2,0,RR-ILS (no MG start),0.0
+Moderate,2,1,RR-ILS (no MG start),0.0
+Moderate,2,2,RR-ILS (no MG start),0.0
+Moderate,2,3,RR-ILS (no MG start),0.0
+Moderate,2,4,RR-ILS (no MG start),0.0
+Moderate,2,5,RR-ILS (no MG start),0.0
+Moderate,2,6,RR-ILS (no MG start),0.0
+Moderate,2,7,RR-ILS (no MG start),0.0
+Moderate,2,8,RR-ILS (no MG start),0.0
+Moderate,2,9,RR-ILS (no MG start),0.0
+Moderate,2,10,RR-ILS (no MG start),0.0
+Moderate,2,11,RR-ILS (no MG start),0.0
+Moderate,2,12,RR-ILS (no MG start),0.0
+Moderate,2,13,RR-ILS (no MG start),0.0
+Moderate,2,14,RR-ILS (no MG start),0.0
+Moderate,2,15,RR-ILS (no MG start),0.0
+Moderate,2,16,RR-ILS (no MG start),0.0
+Moderate,2,17,RR-ILS (no MG start),0.0
+Moderate,2,18,RR-ILS (no MG start),0.0
+Moderate,2,19,RR-ILS (no MG start),0.0
+Moderate,2,20,RR-ILS (no MG start),0.0
+Moderate,2,21,RR-ILS (no MG start),0.0
+Moderate,2,22,RR-ILS (no MG start),0.0
+Moderate,2,23,RR-ILS (no MG start),0.0
+Moderate,2,24,RR-ILS (no MG start),0.0
+Moderate,2,25,RR-ILS (no MG start),0.0
+Moderate,2,26,RR-ILS (no MG start),0.0
+Moderate,2,27,RR-ILS (no MG start),0.0
+Moderate,2,28,RR-ILS (no MG start),0.0
+Moderate,2,29,RR-ILS (no MG start),0.0
+Moderate,3,0,RR-ILS (no MG start),0.0
+Moderate,3,1,RR-ILS (no MG start),0.0
+Moderate,3,2,RR-ILS (no MG start),0.0
+Moderate,3,3,RR-ILS (no MG start),0.0
+Moderate,3,4,RR-ILS (no MG start),0.0
+Moderate,3,5,RR-ILS (no MG start),0.0
+Moderate,3,6,RR-ILS (no MG start),0.0
+Moderate,3,7,RR-ILS (no MG start),0.0
+Moderate,3,8,RR-ILS (no MG start),0.0
+Moderate,3,9,RR-ILS (no MG start),0.0
+Moderate,3,10,RR-ILS (no MG start),0.0
+Moderate,3,11,RR-ILS (no MG start),0.0
+Moderate,3,12,RR-ILS (no MG start),0.0
+Moderate,3,13,RR-ILS (no MG start),0.0
+Moderate,3,14,RR-ILS (no MG start),0.0
+Moderate,3,15,RR-ILS (no MG start),0.0
+Moderate,3,16,RR-ILS (no MG start),0.0
+Moderate,3,17,RR-ILS (no MG start),0.0
+Moderate,3,18,RR-ILS (no MG start),0.0
+Moderate,3,19,RR-ILS (no MG start),0.0
+Moderate,3,20,RR-ILS (no MG start),0.0
+Moderate,3,21,RR-ILS (no MG start),0.0
+Moderate,3,22,RR-ILS (no MG start),0.0
+Moderate,3,23,RR-ILS (no MG start),0.0
+Moderate,3,24,RR-ILS (no MG start),0.0
+Moderate,3,25,RR-ILS (no MG start),0.0
+Moderate,3,26,RR-ILS (no MG start),0.0
+Moderate,3,27,RR-ILS (no MG start),0.0
+Moderate,3,28,RR-ILS (no MG start),0.0
+Moderate,3,29,RR-ILS (no MG start),0.0
+Moderate,4,0,RR-ILS (no MG start),0.0
+Moderate,4,1,RR-ILS (no MG start),0.0
+Moderate,4,2,RR-ILS (no MG start),0.0
+Moderate,4,3,RR-ILS (no MG start),0.0
+Moderate,4,4,RR-ILS (no MG start),0.0
+Moderate,4,5,RR-ILS (no MG start),0.0
+Moderate,4,6,RR-ILS (no MG start),0.0
+Moderate,4,7,RR-ILS (no MG start),0.0
+Moderate,4,8,RR-ILS (no MG start),0.0
+Moderate,4,9,RR-ILS (no MG start),0.0
+Moderate,4,10,RR-ILS (no MG start),0.0
+Moderate,4,11,RR-ILS (no MG start),0.0
+Moderate,4,12,RR-ILS (no MG start),0.0
+Moderate,4,13,RR-ILS (no MG start),0.0
+Moderate,4,14,RR-ILS (no MG start),0.0
+Moderate,4,15,RR-ILS (no MG start),0.0
+Moderate,4,16,RR-ILS (no MG start),0.0
+Moderate,4,17,RR-ILS (no MG start),0.0
+Moderate,4,18,RR-ILS (no MG start),0.0
+Moderate,4,19,RR-ILS (no MG start),0.0
+Moderate,4,20,RR-ILS (no MG start),0.0
+Moderate,4,21,RR-ILS (no MG start),0.0
+Moderate,4,22,RR-ILS (no MG start),0.0
+Moderate,4,23,RR-ILS (no MG start),0.0
+Moderate,4,24,RR-ILS (no MG start),0.0
+Moderate,4,25,RR-ILS (no MG start),0.0
+Moderate,4,26,RR-ILS (no MG start),0.0
+Moderate,4,27,RR-ILS (no MG start),0.0
+Moderate,4,28,RR-ILS (no MG start),0.0
+Moderate,4,29,RR-ILS (no MG start),0.0
+Severe,0,0,RR-ILS (no MG start),0.0
+Severe,0,1,RR-ILS (no MG start),0.0
+Severe,0,2,RR-ILS (no MG start),0.0
+Severe,0,3,RR-ILS (no MG start),0.0
+Severe,0,4,RR-ILS (no MG start),0.0
+Severe,0,5,RR-ILS (no MG start),0.0
+Severe,0,6,RR-ILS (no MG start),0.0
+Severe,0,7,RR-ILS (no MG start),0.0
+Severe,0,8,RR-ILS (no MG start),0.0
+Severe,0,9,RR-ILS (no MG start),0.0
+Severe,0,10,RR-ILS (no MG start),0.0
+Severe,0,11,RR-ILS (no MG start),0.0
+Severe,0,12,RR-ILS (no MG start),0.0
+Severe,0,13,RR-ILS (no MG start),0.0
+Severe,0,14,RR-ILS (no MG start),0.0
+Severe,0,15,RR-ILS (no MG start),0.0
+Severe,0,16,RR-ILS (no MG start),0.0
+Severe,0,17,RR-ILS (no MG start),0.0
+Severe,0,18,RR-ILS (no MG start),0.0
+Severe,0,19,RR-ILS (no MG start),0.0
+Severe,0,20,RR-ILS (no MG start),0.0
+Severe,0,21,RR-ILS (no MG start),0.0
+Severe,0,22,RR-ILS (no MG start),0.0
+Severe,0,23,RR-ILS (no MG start),0.0
+Severe,0,24,RR-ILS (no MG start),0.0
+Severe,0,25,RR-ILS (no MG start),0.0
+Severe,0,26,RR-ILS (no MG start),0.0
+Severe,0,27,RR-ILS (no MG start),0.0
+Severe,0,28,RR-ILS (no MG start),0.0
+Severe,0,29,RR-ILS (no MG start),0.0
+Severe,1,0,RR-ILS (no MG start),0.0
+Severe,1,1,RR-ILS (no MG start),0.0
+Severe,1,2,RR-ILS (no MG start),0.0
+Severe,1,3,RR-ILS (no MG start),0.0
+Severe,1,4,RR-ILS (no MG start),0.0
+Severe,1,5,RR-ILS (no MG start),0.0
+Severe,1,6,RR-ILS (no MG start),0.0
+Severe,1,7,RR-ILS (no MG start),0.0
+Severe,1,8,RR-ILS (no MG start),0.0
+Severe,1,9,RR-ILS (no MG start),0.0
+Severe,1,10,RR-ILS (no MG start),0.0
+Severe,1,11,RR-ILS (no MG start),0.0
+Severe,1,12,RR-ILS (no MG start),0.0
+Severe,1,13,RR-ILS (no MG start),0.0
+Severe,1,14,RR-ILS (no MG start),0.0
+Severe,1,15,RR-ILS (no MG start),0.0
+Severe,1,16,RR-ILS (no MG start),0.0
+Severe,1,17,RR-ILS (no MG start),0.0
+Severe,1,18,RR-ILS (no MG start),0.0
+Severe,1,19,RR-ILS (no MG start),0.0
+Severe,1,20,RR-ILS (no MG start),0.0
+Severe,1,21,RR-ILS (no MG start),0.0
+Severe,1,22,RR-ILS (no MG start),0.0
+Severe,1,23,RR-ILS (no MG start),0.0
+Severe,1,24,RR-ILS (no MG start),0.0
+Severe,1,25,RR-ILS (no MG start),0.0
+Severe,1,26,RR-ILS (no MG start),0.0
+Severe,1,27,RR-ILS (no MG start),0.0
+Severe,1,28,RR-ILS (no MG start),0.0
+Severe,1,29,RR-ILS (no MG start),0.0
+Severe,2,0,RR-ILS (no MG start),0.0
+Severe,2,1,RR-ILS (no MG start),0.0
+Severe,2,2,RR-ILS (no MG start),0.0
+Severe,2,3,RR-ILS (no MG start),0.0
+Severe,2,4,RR-ILS (no MG start),0.0
+Severe,2,5,RR-ILS (no MG start),0.0
+Severe,2,6,RR-ILS (no MG start),0.0
+Severe,2,7,RR-ILS (no MG start),0.0
+Severe,2,8,RR-ILS (no MG start),0.0
+Severe,2,9,RR-ILS (no MG start),0.0
+Severe,2,10,RR-ILS (no MG start),0.0
+Severe,2,11,RR-ILS (no MG start),0.0
+Severe,2,12,RR-ILS (no MG start),0.0
+Severe,2,13,RR-ILS (no MG start),0.0
+Severe,2,14,RR-ILS (no MG start),0.0
+Severe,2,15,RR-ILS (no MG start),0.0
+Severe,2,16,RR-ILS (no MG start),0.0
+Severe,2,17,RR-ILS (no MG start),0.0
+Severe,2,18,RR-ILS (no MG start),0.0
+Severe,2,19,RR-ILS (no MG start),0.0
+Severe,2,20,RR-ILS (no MG start),0.0
+Severe,2,21,RR-ILS (no MG start),0.0
+Severe,2,22,RR-ILS (no MG start),0.0
+Severe,2,23,RR-ILS (no MG start),0.0
+Severe,2,24,RR-ILS (no MG start),0.0
+Severe,2,25,RR-ILS (no MG start),0.0
+Severe,2,26,RR-ILS (no MG start),0.0
+Severe,2,27,RR-ILS (no MG start),0.0
+Severe,2,28,RR-ILS (no MG start),0.0
+Severe,2,29,RR-ILS (no MG start),0.0
+Severe,3,0,RR-ILS (no MG start),0.0
+Severe,3,1,RR-ILS (no MG start),0.0
+Severe,3,2,RR-ILS (no MG start),0.0
+Severe,3,3,RR-ILS (no MG start),0.0
+Severe,3,4,RR-ILS (no MG start),0.0
+Severe,3,5,RR-ILS (no MG start),0.0
+Severe,3,6,RR-ILS (no MG start),0.0
+Severe,3,7,RR-ILS (no MG start),0.0
+Severe,3,8,RR-ILS (no MG start),0.0
+Severe,3,9,RR-ILS (no MG start),0.0
+Severe,3,10,RR-ILS (no MG start),0.0
+Severe,3,11,RR-ILS (no MG start),0.0
+Severe,3,12,RR-ILS (no MG start),0.0
+Severe,3,13,RR-ILS (no MG start),0.0
+Severe,3,14,RR-ILS (no MG start),0.0
+Severe,3,15,RR-ILS (no MG start),0.0
+Severe,3,16,RR-ILS (no MG start),0.0
+Severe,3,17,RR-ILS (no MG start),0.0
+Severe,3,18,RR-ILS (no MG start),0.0
+Severe,3,19,RR-ILS (no MG start),0.0
+Severe,3,20,RR-ILS (no MG start),0.0
+Severe,3,21,RR-ILS (no MG start),0.0
+Severe,3,22,RR-ILS (no MG start),0.0
+Severe,3,23,RR-ILS (no MG start),0.0
+Severe,3,24,RR-ILS (no MG start),0.0
+Severe,3,25,RR-ILS (no MG start),0.0
+Severe,3,26,RR-ILS (no MG start),0.0
+Severe,3,27,RR-ILS (no MG start),0.0
+Severe,3,28,RR-ILS (no MG start),0.0
+Severe,3,29,RR-ILS (no MG start),0.0
+Severe,4,0,RR-ILS (no MG start),0.0
+Severe,4,1,RR-ILS (no MG start),0.0
+Severe,4,2,RR-ILS (no MG start),0.0
+Severe,4,3,RR-ILS (no MG start),0.0
+Severe,4,4,RR-ILS (no MG start),0.0
+Severe,4,5,RR-ILS (no MG start),0.0
+Severe,4,6,RR-ILS (no MG start),0.0
+Severe,4,7,RR-ILS (no MG start),0.0
+Severe,4,8,RR-ILS (no MG start),0.0
+Severe,4,9,RR-ILS (no MG start),0.0
+Severe,4,10,RR-ILS (no MG start),0.0
+Severe,4,11,RR-ILS (no MG start),0.0
+Severe,4,12,RR-ILS (no MG start),0.0
+Severe,4,13,RR-ILS (no MG start),0.0
+Severe,4,14,RR-ILS (no MG start),0.0
+Severe,4,15,RR-ILS (no MG start),0.0
+Severe,4,16,RR-ILS (no MG start),0.0
+Severe,4,17,RR-ILS (no MG start),0.0
+Severe,4,18,RR-ILS (no MG start),0.0
+Severe,4,19,RR-ILS (no MG start),0.0
+Severe,4,20,RR-ILS (no MG start),0.0
+Severe,4,21,RR-ILS (no MG start),0.0
+Severe,4,22,RR-ILS (no MG start),0.0
+Severe,4,23,RR-ILS (no MG start),0.0
+Severe,4,24,RR-ILS (no MG start),0.0
+Severe,4,25,RR-ILS (no MG start),0.0
+Severe,4,26,RR-ILS (no MG start),0.0
+Severe,4,27,RR-ILS (no MG start),0.0
+Severe,4,28,RR-ILS (no MG start),0.0
+Severe,4,29,RR-ILS (no MG start),0.0
+Extreme,0,0,RR-ILS (no MG start),0.0
+Extreme,0,1,RR-ILS (no MG start),0.0
+Extreme,0,2,RR-ILS (no MG start),0.0
+Extreme,0,3,RR-ILS (no MG start),0.0
+Extreme,0,4,RR-ILS (no MG start),0.0
+Extreme,0,5,RR-ILS (no MG start),0.0
+Extreme,0,6,RR-ILS (no MG start),0.0
+Extreme,0,7,RR-ILS (no MG start),0.0
+Extreme,0,8,RR-ILS (no MG start),0.0
+Extreme,0,9,RR-ILS (no MG start),0.0
+Extreme,0,10,RR-ILS (no MG start),0.0
+Extreme,0,11,RR-ILS (no MG start),0.0
+Extreme,0,12,RR-ILS (no MG start),0.0
+Extreme,0,13,RR-ILS (no MG start),0.0
+Extreme,0,14,RR-ILS (no MG start),0.0
+Extreme,0,15,RR-ILS (no MG start),0.0
+Extreme,0,16,RR-ILS (no MG start),0.0
+Extreme,0,17,RR-ILS (no MG start),0.0
+Extreme,0,18,RR-ILS (no MG start),0.0
+Extreme,0,19,RR-ILS (no MG start),0.0
+Extreme,0,20,RR-ILS (no MG start),0.0
+Extreme,0,21,RR-ILS (no MG start),0.0
+Extreme,0,22,RR-ILS (no MG start),0.0
+Extreme,0,23,RR-ILS (no MG start),0.0
+Extreme,0,24,RR-ILS (no MG start),0.0
+Extreme,0,25,RR-ILS (no MG start),0.0
+Extreme,0,26,RR-ILS (no MG start),0.0
+Extreme,0,27,RR-ILS (no MG start),0.0
+Extreme,0,28,RR-ILS (no MG start),0.0
+Extreme,0,29,RR-ILS (no MG start),0.0
+Extreme,1,0,RR-ILS (no MG start),0.0
+Extreme,1,1,RR-ILS (no MG start),0.0
+Extreme,1,2,RR-ILS (no MG start),0.0
+Extreme,1,3,RR-ILS (no MG start),0.0
+Extreme,1,4,RR-ILS (no MG start),0.0
+Extreme,1,5,RR-ILS (no MG start),0.0
+Extreme,1,6,RR-ILS (no MG start),0.0
+Extreme,1,7,RR-ILS (no MG start),0.0
+Extreme,1,8,RR-ILS (no MG start),0.0
+Extreme,1,9,RR-ILS (no MG start),0.0028636125748784
+Extreme,1,10,RR-ILS (no MG start),0.0
+Extreme,1,11,RR-ILS (no MG start),0.0
+Extreme,1,12,RR-ILS (no MG start),0.0
+Extreme,1,13,RR-ILS (no MG start),0.0
+Extreme,1,14,RR-ILS (no MG start),0.0
+Extreme,1,15,RR-ILS (no MG start),0.0
+Extreme,1,16,RR-ILS (no MG start),0.0
+Extreme,1,17,RR-ILS (no MG start),0.0
+Extreme,1,18,RR-ILS (no MG start),0.0
+Extreme,1,19,RR-ILS (no MG start),0.0
+Extreme,1,20,RR-ILS (no MG start),0.0
+Extreme,1,21,RR-ILS (no MG start),0.0
+Extreme,1,22,RR-ILS (no MG start),0.0
+Extreme,1,23,RR-ILS (no MG start),0.0
+Extreme,1,24,RR-ILS (no MG start),0.0
+Extreme,1,25,RR-ILS (no MG start),0.0
+Extreme,1,26,RR-ILS (no MG start),0.0
+Extreme,1,27,RR-ILS (no MG start),0.0
+Extreme,1,28,RR-ILS (no MG start),0.0
+Extreme,1,29,RR-ILS (no MG start),0.0
+Extreme,2,0,RR-ILS (no MG start),0.0018230353681762
+Extreme,2,1,RR-ILS (no MG start),0.0
+Extreme,2,2,RR-ILS (no MG start),0.0
+Extreme,2,3,RR-ILS (no MG start),0.0
+Extreme,2,4,RR-ILS (no MG start),0.0
+Extreme,2,5,RR-ILS (no MG start),0.0
+Extreme,2,6,RR-ILS (no MG start),0.0
+Extreme,2,7,RR-ILS (no MG start),0.0018230353681762
+Extreme,2,8,RR-ILS (no MG start),0.0018230353681762
+Extreme,2,9,RR-ILS (no MG start),0.0
+Extreme,2,10,RR-ILS (no MG start),0.0
+Extreme,2,11,RR-ILS (no MG start),0.0
+Extreme,2,12,RR-ILS (no MG start),0.0018230353681762
+Extreme,2,13,RR-ILS (no MG start),0.0018230353681762
+Extreme,2,14,RR-ILS (no MG start),0.0
+Extreme,2,15,RR-ILS (no MG start),0.0018230353681762
+Extreme,2,16,RR-ILS (no MG start),0.0
+Extreme,2,17,RR-ILS (no MG start),0.0
+Extreme,2,18,RR-ILS (no MG start),0.0018230353681762
+Extreme,2,19,RR-ILS (no MG start),0.0018230353681762
+Extreme,2,20,RR-ILS (no MG start),0.0018230353681762
+Extreme,2,21,RR-ILS (no MG start),0.0
+Extreme,2,22,RR-ILS (no MG start),0.0018230353681762
+Extreme,2,23,RR-ILS (no MG start),0.0
+Extreme,2,24,RR-ILS (no MG start),0.0018230353681762
+Extreme,2,25,RR-ILS (no MG start),0.0018230353681762
+Extreme,2,26,RR-ILS (no MG start),0.0018230353681762
+Extreme,2,27,RR-ILS (no MG start),0.0018230353681762
+Extreme,2,28,RR-ILS (no MG start),0.0018230353681762
+Extreme,2,29,RR-ILS (no MG start),0.0018230353681762
+Extreme,3,0,RR-ILS (no MG start),0.0
+Extreme,3,1,RR-ILS (no MG start),0.0
+Extreme,3,2,RR-ILS (no MG start),0.0
+Extreme,3,3,RR-ILS (no MG start),0.0
+Extreme,3,4,RR-ILS (no MG start),0.0
+Extreme,3,5,RR-ILS (no MG start),0.0
+Extreme,3,6,RR-ILS (no MG start),0.0
+Extreme,3,7,RR-ILS (no MG start),0.0
+Extreme,3,8,RR-ILS (no MG start),0.0
+Extreme,3,9,RR-ILS (no MG start),0.0
+Extreme,3,10,RR-ILS (no MG start),0.0
+Extreme,3,11,RR-ILS (no MG start),0.0
+Extreme,3,12,RR-ILS (no MG start),0.0
+Extreme,3,13,RR-ILS (no MG start),0.0
+Extreme,3,14,RR-ILS (no MG start),0.0
+Extreme,3,15,RR-ILS (no MG start),0.0
+Extreme,3,16,RR-ILS (no MG start),0.0
+Extreme,3,17,RR-ILS (no MG start),0.0
+Extreme,3,18,RR-ILS (no MG start),0.0
+Extreme,3,19,RR-ILS (no MG start),0.0
+Extreme,3,20,RR-ILS (no MG start),0.0
+Extreme,3,21,RR-ILS (no MG start),0.0
+Extreme,3,22,RR-ILS (no MG start),0.0
+Extreme,3,23,RR-ILS (no MG start),0.0
+Extreme,3,24,RR-ILS (no MG start),0.0
+Extreme,3,25,RR-ILS (no MG start),0.0
+Extreme,3,26,RR-ILS (no MG start),0.0
+Extreme,3,27,RR-ILS (no MG start),0.0
+Extreme,3,28,RR-ILS (no MG start),0.0
+Extreme,3,29,RR-ILS (no MG start),0.0
+Extreme,4,0,RR-ILS (no MG start),0.0
+Extreme,4,1,RR-ILS (no MG start),0.0
+Extreme,4,2,RR-ILS (no MG start),0.0
+Extreme,4,3,RR-ILS (no MG start),0.0
+Extreme,4,4,RR-ILS (no MG start),0.0
+Extreme,4,5,RR-ILS (no MG start),0.0
+Extreme,4,6,RR-ILS (no MG start),0.0
+Extreme,4,7,RR-ILS (no MG start),0.0
+Extreme,4,8,RR-ILS (no MG start),0.0
+Extreme,4,9,RR-ILS (no MG start),0.0
+Extreme,4,10,RR-ILS (no MG start),0.0
+Extreme,4,11,RR-ILS (no MG start),0.0
+Extreme,4,12,RR-ILS (no MG start),0.0
+Extreme,4,13,RR-ILS (no MG start),0.0
+Extreme,4,14,RR-ILS (no MG start),0.0
+Extreme,4,15,RR-ILS (no MG start),0.0
+Extreme,4,16,RR-ILS (no MG start),0.0
+Extreme,4,17,RR-ILS (no MG start),0.0
+Extreme,4,18,RR-ILS (no MG start),0.0
+Extreme,4,19,RR-ILS (no MG start),0.0
+Extreme,4,20,RR-ILS (no MG start),0.0
+Extreme,4,21,RR-ILS (no MG start),0.0
+Extreme,4,22,RR-ILS (no MG start),0.0
+Extreme,4,23,RR-ILS (no MG start),0.0
+Extreme,4,24,RR-ILS (no MG start),0.0
+Extreme,4,25,RR-ILS (no MG start),0.0
+Extreme,4,26,RR-ILS (no MG start),0.0
+Extreme,4,27,RR-ILS (no MG start),0.0
+Extreme,4,28,RR-ILS (no MG start),0.0
+Extreme,4,29,RR-ILS (no MG start),0.0
