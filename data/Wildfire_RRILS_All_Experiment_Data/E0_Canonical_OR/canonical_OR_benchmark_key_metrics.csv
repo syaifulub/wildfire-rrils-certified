@@ -1,0 +1,7 @@
+Metric,Value
+Direct MIP–Exact LBBD objective agreement,9/9
+Greedy LBBD mean optimality gap (%),3.373319350548952
+ILS M&A22 best-of-10 mean gap (%),0.0
+ILS M&A22 mean-run gap (%),1.2853081278128735
+ILS M&A22 exact-hit instances (best of 10),9
+Greedy LBBD exact-hit instances,2
