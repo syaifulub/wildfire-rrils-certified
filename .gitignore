@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# fleet modules written at run time by orig_ext.module(m) and v10_ext
+src/_fleet_m*.py
+src/_fleet_custom_*.py
+# scratch output of the reproduction notebook
+build/
+# third-party Cell2Fire instances (not redistributed; see README)
+data/cell2fire/

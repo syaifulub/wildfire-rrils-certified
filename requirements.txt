@@ -1,0 +1,9 @@
+# Versions used for every result in the paper (Python 3.13.18).
+numpy==2.5.3
+scipy==1.18.1        # includes HiGHS (scipy.optimize.milp) for the exact models
+pandas==3.0.5
+numba==0.68.1
+statsmodels==0.15.0  # multilevel gap-loss models (analysis_v21/v22)
+matplotlib==3.11.2
+# to run the notebooks
+jupyter

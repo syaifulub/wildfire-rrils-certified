@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the article below."
+title: "Code and data for: Certified One-Step Allocation of Heterogeneous Wildfire Suppression Resources: When Do Search Quality and Look-Ahead Matter?"
+type: software
+authors:
+  - family-names: Anam
+    given-names: Syaiful
+    email: syaiful@ub.ac.id
+    affiliation: "Department of Mathematics, Universitas Brawijaya"
+  - family-names: Zamri
+    given-names: Nur Ezlin
+    affiliation: "Department of Mathematics and Statistics, Universiti Putra Malaysia"
+  - family-names: Zarkasi
+    given-names: Ahmad
+    affiliation: "Department of Physics, Universitas Mulawarman"
+  - family-names: Rasikhun
+    given-names: Hady
+    affiliation: "Department of Mining Engineering, Muhammadiyah University of Mataram"
+repository-code: "https://github.com/syaifulub/wildfire-rrils-certified"
+date-released: 2026-12-08
+keywords:
+  - wildfire suppression
+  - dynamic resource allocation
+  - submodular optimization
+  - Lagrangian relaxation
+  - iterated local search
+  - rollout
+preferred-citation:
+  type: article
+  title: "Certified One-Step Allocation of Heterogeneous Wildfire Suppression Resources: When Do Search Quality and Look-Ahead Matter?"
+  authors:
+    - family-names: Anam
+      given-names: Syaiful
+    - family-names: Zamri
+      given-names: Nur Ezlin
+    - family-names: Zarkasi
+      given-names: Ahmad
+    - family-names: Rasikhun
+      given-names: Hady
+  journal: "Computers & Operations Research"
+  status: submitted
+  year: 2026
