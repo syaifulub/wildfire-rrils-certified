@@ -1,0 +1,19 @@
+\begin{table}[!htbp]
+\centering
+\caption{Multilevel models of the pairs of Table~\ref{tab:gap_link}: estimates for each gap-difference class relative to differences below $0.1$ percentage points, with 95\% intervals. GEE: generalized estimating equations with an exchangeable working correlation within scenarios (1200 clusters) and robust errors; all models include fixed effects for the four landscape--fleet combinations. The mixed logistic model was fitted by variational Bayes (posterior mean $\pm1.96$ posterior standard deviations; random-intercept standard deviation 1.52 on the logit scale). P(heuristic worse $\mid$ difference) is estimated separately per class; below $0.1$ points it is 0.55 [0.50, 0.60]. A model with a threshold indicator (difference $>0.1$) and a continuous $\log_{10}$ term above it gave odds ratios of 1.09 [0.83, 1.43] and 1.05 [0.88, 1.25] for the direction.}
+\label{tab:gap_models}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}Xlll}
+\toprule
+\textbf{Outcome (model)} & \textbf{0.1--0.3} & \textbf{0.3--1} & \textbf{$>$1} \\
+\midrule
+Outcome differs from RR-ILS (odds ratio; GEE, 8400 pairs) & 3.66 [3.15, 4.25] & 4.37 [3.81, 5.01] & 5.89 [5.11, 6.79] \\
+Heuristic worse, given a difference (odds ratio; GEE, 3177 pairs) & 1.03 [0.79, 1.34] & 1.20 [0.95, 1.51] & 1.15 [0.92, 1.45] \\
+\quad same, mixed logistic with random scenario intercept & 1.04 [0.83, 1.29] & 1.28 [1.09, 1.50] & 1.22 [1.06, 1.40] \\
+P(heuristic worse $\mid$ difference) (GEE) & 0.59 [0.53, 0.64] & 0.61 [0.57, 0.64] & 0.61 [0.58, 0.65] \\
+Loss excess (percentage points of the RR-ILS mean; GEE, 8400 pairs) & +5.3 [+0.7, +9.8] & +10.3 [+6.1, +14.4] & +7.5 [+3.6, +11.4] \\
+\quad same, losses winsorized at 1\% and 99\% & +5.5 [+1.5, +9.5] & +9.9 [+6.7, +13.2] & +5.1 [+2.8, +7.5] \\
+\bottomrule
+\end{tabularx}
+\end{table}

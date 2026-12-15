@@ -1,0 +1,28 @@
+\begin{table}[!htbp]
+\centering
+\caption{Multilevel models of the paired certified-gap and loss differences: estimates for each gap-difference class relative to differences below $0.1$ percentage points, with 95\% intervals. (a) Fleet experiments (12 and 18 resources; seven heuristics; Table~\ref{tab:gap_link}). (b) Six-resource main benchmark (MG-Greedy, its local-search variant, CG-RR-ILS with two tolerances, and Exact-1S; 1200 scenarios). GEE: generalized estimating equations with an exchangeable working correlation within scenarios (1200 clusters in each panel) and robust errors; fixed effects for the landscape--fleet (a) or landscape--profile (b) combinations. Mixed logistic models fitted by variational Bayes (posterior mean $\pm1.96$ posterior standard deviations). Below $0.1$ points, P(heuristic worse $\mid$ difference) is 0.55 [0.50, 0.60] in (a) and 0.52 [0.48, 0.56] in (b). In (b), an independence working correlation gives odds ratios of 17--21 for the first row; without condition effects they are smaller (1.7--11), because large gap differences occur mainly on the small landscapes, where outcomes rarely differ.}
+\label{tab:gap_models}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}Xlll}
+\toprule
+\textbf{Outcome (model)} & \textbf{0.1--0.3} & \textbf{0.3--1} & \textbf{$>$1} \\
+\midrule
+\multicolumn{4}{l}{\emph{(a) Fleet experiments, 12 and 18 resources}}\\
+Outcome differs from RR-ILS (odds ratio; GEE, 8400 pairs) & 3.66 [3.15, 4.25] & 4.37 [3.81, 5.01] & 5.89 [5.11, 6.79] \\
+Heuristic worse, given a difference (odds ratio; GEE, 3177 pairs) & 1.03 [0.79, 1.34] & 1.20 [0.95, 1.51] & 1.15 [0.92, 1.45] \\
+\quad same, mixed logistic with random scenario intercept & 1.04 [0.83, 1.29] & 1.28 [1.09, 1.50] & 1.22 [1.06, 1.40] \\
+P(heuristic worse $\mid$ difference) (GEE) & 0.59 [0.53, 0.64] & 0.61 [0.57, 0.64] & 0.61 [0.58, 0.65] \\
+Loss excess (percentage points of the RR-ILS mean; GEE) & $+$5.3 [$+$0.7, $+$9.8] & $+$10.3 [$+$6.1, $+$14.4] & $+$7.5 [$+$3.6, $+$11.4] \\
+\quad same, losses winsorized at 1\% and 99\% & $+$5.5 [$+$1.5, $+$9.5] & $+$9.9 [$+$6.7, $+$13.2] & $+$5.1 [$+$2.8, $+$7.5] \\
+\midrule
+\multicolumn{4}{l}{\emph{(b) Main benchmark, six resources}}\\
+Outcome differs from RR-ILS (odds ratio; GEE, 6000 pairs) & 21.80 [16.56, 28.70] & 23.49 [17.73, 31.10] & 22.42 [15.62, 32.17] \\
+Heuristic worse, given a difference (odds ratio; GEE, 2174 pairs) & 0.93 [0.73, 1.19] & 0.85 [0.64, 1.13] & 0.62 [0.41, 0.95] \\
+\quad same, mixed logistic with random scenario intercept & 0.90 [0.71, 1.13] & 0.78 [0.60, 1.02] & 0.48 [0.31, 0.75] \\
+P(heuristic worse $\mid$ difference) (GEE) & 0.52 [0.47, 0.57] & 0.48 [0.42, 0.53] & 0.42 [0.33, 0.50] \\
+Loss excess (percentage points of the RR-ILS mean; GEE) & $+$4.7 [$+$0.8, $+$8.5] & $-$0.1 [$-$6.6, $+$6.4] & $-$4.4 [$-$9.9, $+$1.2] \\
+\quad same, losses winsorized at 1\% and 99\% & $+$3.3 [$+$0.9, $+$5.7] & $-$1.6 [$-$4.6, $+$1.5] & $-$2.2 [$-$5.0, $+$0.7] \\
+\bottomrule
+\end{tabularx}
+\end{table}

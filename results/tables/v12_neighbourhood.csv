@@ -1,0 +1,5 @@
+,g_sampled_x1,g_sampled_x1,g_sampled_x1,g_full_x1,g_full_x1,g_full_x1,g_sampled_x4,g_sampled_x4,g_sampled_x4,g_full_x4,g_full_x4,g_full_x4,t_sampled_x1,t_sampled_x1,t_sampled_x1,t_full_x1,t_full_x1,t_full_x1,t_sampled_x4,t_sampled_x4,t_sampled_x4,t_full_x4,t_full_x4,t_full_x4
+,mean,min,max,mean,min,max,mean,min,max,mean,min,max,mean,min,max,mean,min,max,mean,min,max,mean,min,max
+m,,,,,,,,,,,,,,,,,,,,,,,,
+48,-0.002,-0.111,0.123,0.142,-0.002,0.506,-0.102,-0.296,0.0,-0.025,-0.083,0.022,0.805,0.479,1.453,0.503,0.449,0.599,1.961,1.817,2.253,1.997,1.787,2.331
+96,0.575,0.026,0.978,1.418,0.459,2.072,0.029,-0.061,0.248,0.109,-0.018,0.24,1.371,0.891,1.919,1.051,0.884,1.193,4.372,4.093,4.886,4.094,3.445,5.241

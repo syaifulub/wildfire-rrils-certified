@@ -1,0 +1,26 @@
+\begin{table}[!htbp]
+\centering
+\caption{Certified gap and closed-loop loss in the fleet experiments (12 and 18 resources; 300 scenarios per landscape and fleet size). Each pair compares one of seven one-step heuristics (ILS-adapted, PSO, DE, MG-Greedy, its local-search variant, and CG-RR-ILS with $\epsilon=0.01\%$ and $0.1\%$) with RR-ILS in the same scenario. Gap difference: mean certified gap of the heuristic minus that of RR-ILS (percentage points). Worse, better, tied: share of pairs in which the heuristic had a higher, lower, or equal loss (\%). Excess: mean loss difference in \% of the RR-ILS mean. $p$: two-sided sign test on the untied pairs; the pairs of one scenario are not independent, so these values are descriptive. Rank correlation between gap and loss differences within the pairs: 0.05--0.11 in the four landscape--fleet combinations.}
+\label{tab:gap_link}
+\footnotesize
+\begin{tabular}{llrrrrrr}
+\toprule
+\textbf{Landscape} & \textbf{Gap diff.} & \textbf{Pairs} & \textbf{Worse} & \textbf{Better} & \textbf{Tied} & \textbf{Excess} & $p$ \\
+\midrule
+$20\times20$ & $<$0.1 & 2117 & 3.9 & 2.9 & 93.2 & 0.6 & 0.080 \\
+ & 0.1--0.3 & 244 & 22.1 & 11.5 & 66.4 & 10.2 & 0.005 \\
+ & 0.3--1 & 575 & 24.3 & 17.6 & 58.1 & 6.3 & 0.014 \\
+ & $>$1 & 1264 & 20.3 & 13.3 & 66.5 & 1.6 & $<0.001$ \\
+\midrule
+$30\times30$ & $<$0.1 & 1597 & 17.2 & 14.0 & 68.8 & 2.0 & 0.025 \\
+ & 0.1--0.3 & 504 & 39.7 & 32.1 & 28.2 & 11.1 & 0.052 \\
+ & 0.3--1 & 861 & 45.5 & 27.1 & 27.4 & 19.8 & $<0.001$ \\
+ & $>$1 & 1238 & 38.7 & 25.9 & 35.4 & 16.4 & $<0.001$ \\
+\midrule
+Both & $<$0.1 & 3714 & 9.6 & 7.7 & 82.7 & 1.2 & 0.004 \\
+ & 0.1--0.3 & 748 & 34.0 & 25.4 & 40.6 & 10.8 & 0.003 \\
+ & 0.3--1 & 1436 & 37.0 & 23.3 & 39.7 & 14.4 & $<0.001$ \\
+ & $>$1 & 2502 & 29.4 & 19.5 & 51.1 & 8.9 & $<0.001$ \\
+\bottomrule
+\end{tabular}
+\end{table}
